@@ -1,0 +1,59 @@
+/* VOICE everyday expert advice, plain and direct
+   IDEA a field manual page from the person who keeps 550 sites running
+   PICTURE the title band in the article's color, with a bold tag and reading time
+   COLOUR same palette as the portfolio: tangerine, plum, mint, sun, pink, sky
+   TYPE Unbounded display + DM Sans text
+   LAYOUT colored title band, one 70ch reading column, callouts full column width */
+:root{color-scheme:light dark;--bg:light-dark(#fffaf3,#140b24);--ink:light-dark(#1d1033,#fbf3ff);--soft:light-dark(#5b4a72,#c9b9de);--line:light-dark(#ecdfd0,#2c1f45);--card:light-dark(#ffffff,#1e1333);--hero:#ff6a2b;--mint:#2ee6a6;--sun:#ffe14d;--pink:#ff4fa3;--sky:#4db8ff;--plum:#1d1033}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3{font-family:Unbounded,"Arial Black",sans-serif;letter-spacing:-.02em;line-height:1.1;text-wrap:balance}
+.top{background:var(--accent,var(--hero));color:var(--plum);padding:18px max(5vw,16px) clamp(32px,5vw,64px)}
+.top nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;max-width:1080px;margin:0 auto 36px}
+.top nav a{font-weight:700;text-decoration:none;padding:10px 14px;border-radius:999px}
+.top nav a:hover,.top nav a:focus-visible{background:var(--plum);color:#fff}
+.top .in{max-width:1080px;margin:0 auto}
+.tag{display:inline-block;background:var(--plum);color:#fff;font-weight:700;font-size:14px;padding:5px 12px;border-radius:999px}
+.top h1{font-size:clamp(30px,4.6vw,52px);margin:16px 0 14px;max-width:22ch}
+.dek{font-size:clamp(18px,2vw,21px);font-weight:500;max-width:40em;margin:0}
+.meta{display:flex;align-items:center;gap:12px;margin-top:22px;font-size:15px;font-weight:700}
+.meta .av{width:44px;height:44px;border-radius:12px;border:3px solid var(--plum);background:url(https://github.com/aboddy-ai.png?size=300) center/cover;flex:none}
+main{max-width:720px;margin:0 auto;padding:clamp(28px,4vw,56px) max(5vw,16px) 40px}
+main h2{font-size:clamp(22px,2.6vw,28px);margin:44px 0 12px}
+main h3{font-size:19px;margin:28px 0 8px}
+main p,main li{max-width:68ch}
+main ul,main ol{padding-left:22px}
+main li{margin:6px 0}
+.box{border-radius:18px;padding:18px 20px;margin:26px 0;border:2px solid var(--line);background:var(--card)}
+.box.key{background:var(--sun);color:var(--plum);border-color:var(--sun)}
+.box.warn{background:var(--pink);color:var(--plum);border-color:var(--pink)}
+.box.good{background:var(--mint);color:var(--plum);border-color:var(--mint)}
+.box b:first-child{display:block;font-family:Unbounded,sans-serif;font-size:15px;margin-bottom:6px}
+.box p{margin:6px 0}
+.prompt{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin:22px 0}
+.pair .box{margin:0}
+.checks{list-style:none;padding:0}
+.checks li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:12px 0;border-bottom:1.5px solid var(--line);margin:0}
+.checks li::before{content:"";width:22px;height:22px;border-radius:6px;border:3px solid var(--hero);margin-top:3px}
+.checks b{display:block}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin:26px 0}
+.figs div{border-radius:16px;padding:14px 16px;background:var(--plum);color:#fff}
+.figs strong{display:block;font-family:Unbounded,sans-serif;font-size:clamp(22px,3vw,30px);color:var(--sun);white-space:nowrap}
+.figs span{font-size:14px}
+.tbl{overflow-x:auto;margin:22px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1.5px solid var(--line);vertical-align:top}
+th{font-weight:700}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 5px;overflow-wrap:anywhere}
+.cta{background:var(--plum);color:#fff;border-radius:22px;padding:26px;margin:48px 0 10px;display:grid;gap:12px}
+.cta h2{margin:0;color:#fff;font-size:24px}
+.cta p{margin:0;color:#e4d8f2}
+.cta a{justify-self:start;background:var(--sun);color:var(--plum);font-weight:700;text-decoration:none;border-radius:999px;padding:12px 22px}
+.src{font-size:15px;color:var(--soft)}
+.src a{overflow-wrap:anywhere}
+footer{background:var(--plum);color:#d8cbea;font-size:14px;padding:22px max(5vw,16px);text-align:center}
+@media(max-width:600px){.pair{grid-template-columns:minmax(0,1fr)}th,td{padding:8px 6px}table{font-size:14px}}
