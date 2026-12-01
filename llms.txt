@@ -10,6 +10,7 @@
 - Hosting and security: cPanel/WHM, hacked-site cleanup, server hardening, DNS
 
 ## Articles
+- [Why You Will Fail 10DLC the First Try](https://aboddy.com/blog/why-you-will-fail-10dlc-the-first-try.html): Most A2P 10DLC texting registrations get rejected the first time, usually because of the website. The mistakes reviewers catch and a checklist to pass.
 
 - [Your AI-Built Website Probably Skipped These 15 Things](https://aboddy.com/blog/ai-built-website-checklist.html): AI builders get you a good-looking site in an afternoon. The problems are the things nobody asked it for, so nobody checked.
 - [Case Study: Letting AI Work in Client Sites Without Ever Seeing a Password](https://aboddy.com/blog/case-study-ai-admin-without-passwords.html): AI can do real admin work in a website's back end. The hard part is doing it safely. Here's the setup I built: one-hour logins, a separate browser, and an AI that never touches a credential.
