@@ -1,0 +1,8 @@
+# Files Cloudflare should not serve publicly
+.git
+.github
+.gitignore
+.assetsignore
+wrangler.jsonc
+README.md
+*.zip
