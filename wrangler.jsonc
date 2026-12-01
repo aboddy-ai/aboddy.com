@@ -1,0 +1,14 @@
+{
+  // aboddy.com: static portfolio served from Cloudflare Workers static assets.
+  "name": "aboddy-com",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "aboddy.com", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "none"
+  }
+}
