@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PGKNCTKC29"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PGKNCTKC29');</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Study $34K Software Replaced</title>
+<meta name="description" content="Two subscriptions, two in-house replacements built with AI in about 14 weeks, and both do more than the tools they replaced.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://aboddy.com/blog/case-study-replacing-34k-software.html">
+<link rel="stylesheet" href="blog.css">
+</head>
+<body style="--accent:#2ee6a6">
+<header class="top">
+  <nav aria-label="Site"><a href="../index.html">← Aaron Boddy</a><a href="../index.html#writing">All articles</a></nav>
+  <div class="in">
+    <span class="tag">Case study</span>
+    <h1>Case Study: Replacing $34,000 a Year in Software With Tools That Cost $780</h1>
+    <p class="dek">Two subscriptions, two in-house replacements built with AI in about 14 weeks, and both do more than the tools they replaced.</p>
+    <div class="meta"><span class="av" role="img" aria-label="Aaron Boddy"></span><span>Aaron Boddy · Nov 30, 2026 · 3 min read</span></div>
+  </div>
+</header>
+<main>
+
+<div class="figs">
+<div><strong>$34,000</strong><span>yearly cost of the two subscriptions</span></div>
+<div><strong>$780</strong><span>yearly cost to run the replacements</span></div>
+<div><strong>$33,220</strong><span>saved every year</span></div>
+<div><strong>14 wks</strong><span>to build both, alongside normal work</span></div>
+</div>
+
+<h2>The situation</h2>
+<p>I lead the web team at a marketing agency that hosts and maintains roughly 550 client websites. Two tools were costing real money: a site monitoring and update service at $500 a month, and a digital asset platform for brand photos at $28,000 a year.</p>
+<p>Both worked, but we used a fraction of what we paid for, and both were missing things we wanted.</p>
+
+<h2>Replacement 1: site monitoring</h2>
+<p>I built a monitoring service on Cloudflare Workers that checks about 450 client sites every hour. It runs for about $5 a month.</p>
+<ul>
+<li>Rechecks every 10 minutes while a site is down, and sends one alert when it goes down and one when it's back</li>
+<li>Detects when a whole server is down, so we don't get 200 separate alerts</li>
+<li>Fixes expired SSL certificates automatically</li>
+<li>Sends a daily report of broken sitemap links and alerts us when a client's DNS changes</li>
+<li>Sends branded alert emails clients can actually understand</li>
+</ul>
+<p>It has gone through 18 releases since launch, and a white-label version is set up as a product that can be sold.</p>
+
+<h2>Replacement 2: media library</h2>
+<p>The asset platform was replaced by a library on Google Drive with its own dashboard, for about $60 a month in AI usage.</p>
+<ul>
+<li>AI tagging and alt-text search, so finding "outdoor speaker, evening, patio" actually works</li>
+<li>Uploads renamed automatically to our naming standard</li>
+<li>Client review boards with expiring links</li>
+<li>A blocklist for images with known copyright problems</li>
+<li>Its own Claude connector, so AI can search and pull images directly</li>
+</ul>
+
+<div class="tbl"><table>
+<thead><tr><th>Tool</th><th style="text-align:right">Old cost / yr</th><th style="text-align:right">New cost / yr</th><th style="text-align:right">Saved</th></tr></thead>
+<tbody>
+<tr><td>Site monitoring</td><td style="text-align:right">$6,000</td><td style="text-align:right">$60</td><td style="text-align:right">$5,940</td></tr>
+<tr><td>Media library</td><td style="text-align:right">$28,000</td><td style="text-align:right">$720</td><td style="text-align:right">$27,280</td></tr>
+<tr><th>Total</th><th style="text-align:right">$34,000</th><th style="text-align:right">$780</th><th style="text-align:right">$33,220</th></tr>
+</tbody></table></div>
+
+<h2>What made it work</h2>
+<ul>
+<li><b>Build what you use, not the vendor's whole product.</b> We copied the 20% we relied on and added what we'd always wanted.</li>
+<li><b>Ship small and often.</b> The first version did one job. Everything after came from real use.</li>
+<li><b>Keep the data somewhere you already own.</b> Google Drive and Cloudflare mean no new vendor to get locked into.</li>
+<li><b>Use AI as a fast junior developer, not an oracle.</b> Every release was reviewed and tested before it touched client sites.</li>
+</ul>
+
+<div class="box key"><b>When you shouldn't do this</b><p>If nobody on your team can maintain the replacement, keep paying. Same if the tool handles payments, health data or anything with strict compliance rules, or if the bill is small enough that it's not worth the risk. A cheap tool nobody can fix is more expensive than a subscription.</p></div>
+
+<p class="src">The figures are actual subscription costs and actual running costs. Build time isn't subtracted.</p>
+
+<div class="cta"><h2>Paying for software you barely use?</h2><p>I'll review your subscriptions and tell you plainly which ones are worth replacing, which aren't, and what it would cost to build the replacement.</p><a href="../index.html#contact">Get in touch</a></div>
+
+</main>
+<footer>© 2026 Aaron D. Boddy · Spring, TX (Houston)</footer>
+</body>
+</html>

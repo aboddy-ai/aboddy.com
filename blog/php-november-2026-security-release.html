@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PGKNCTKC29"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PGKNCTKC29');</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PHP November Security Release</title>
+<meta name="description" content="Seven critical flaws, all fixed by one update. Here&#x27;s who is actually exposed, what to check, and what to ask your host.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://aboddy.com/blog/php-november-2026-security-release.html">
+<link rel="stylesheet" href="blog.css">
+</head>
+<body style="--accent:#4db8ff">
+<header class="top">
+  <nav aria-label="Site"><a href="../index.html">← Aaron Boddy</a><a href="../index.html#writing">All articles</a></nav>
+  <div class="in">
+    <span class="tag">Security</span>
+    <h1>PHP's November Security Release: What Site Owners Should Do This Week</h1>
+    <p class="dek">Seven critical flaws, all fixed by one update. Here's who is actually exposed, what to check, and what to ask your host.</p>
+    <div class="meta"><span class="av" role="img" aria-label="Aaron Boddy"></span><span>Aaron Boddy · Nov 30, 2026 · 3 min read</span></div>
+  </div>
+</header>
+<main>
+
+<div class="box key"><b>The short version</b><p>Update PHP to 8.2.36, 8.3.37, 8.4.28 or 8.5.13 (or move to 8.6.0), then restart PHP so the update actually takes effect. If your site runs PHP 8.1 or older, it is no longer getting security fixes at all.</p></div>
+
+<h2>What happened</h2>
+<p>On November 19, 2026, the PHP project shipped security updates for every supported version. The release fixes 17 published advisories. Seven are rated critical, each scoring 9.2 on the CVSS 4.0 scale, and several can lead to remote code execution.</p>
+<p>This came right after October's emergency patches for the "PHP2Shell" memory-safety flaws (CVE-2026-109618 and CVE-2026-109619). If you skipped October's update, you are now two rounds behind.</p>
+
+<h2>Should you panic?</h2>
+<p>No, but don't wait either. PHP's own notice said the critical issues need non-default or uncommon setups. When the fixes shipped, none of the 17 were on CISA's list of known exploited vulnerabilities, and nobody had reported attacks in the wild.</p>
+<p>That can change fast. Researchers have already published demonstrations for some of these flaws, and the time between a public demo and real attacks keeps getting shorter.</p>
+
+<h2>Who is most exposed</h2>
+<div class="tbl"><table>
+<thead><tr><th>Flaw</th><th>You're at risk if…</th></tr></thead>
+<tbody>
+<tr><td>CVE-2026-115560</td><td>Several apps share one session store but read sessions in different formats, with upload progress turned on.</td></tr>
+<tr><td>CVE-2026-126714</td><td>You use PHP's default file-based sessions. That's most sites, though the attack needs specific timing.</td></tr>
+<tr><td>CVE-2026-129289</td><td>PHP-FPM sits behind nginx or Apache with backend connection reuse turned on.</td></tr>
+<tr><td>CVE-2026-129496</td><td>PHP logs errors to a file in non-thread-safe builds.</td></tr>
+<tr><td>CVE-2026-129474, CVE-2026-129182</td><td>You run PHP 8.5 with certain debugging or per-folder memory settings.</td></tr>
+</tbody></table></div>
+<p>If that table means nothing to you, that's normal. It's your host's or your developer's job to know, and the fix is the same either way: update.</p>
+
+<h2>What to do this week</h2>
+<ol>
+<li><b>Find your PHP version.</b> In cPanel, open MultiPHP Manager. In WordPress, go to Tools → Site Health → Info → Server. In Joomla, go to System → System Information.</li>
+<li><b>Update and restart.</b> On a server you manage, install the November release and fully restart PHP-FPM, not just reload it. Then confirm the version from the web server itself.</li>
+<li><b>If you can't update today,</b> use PHP's stopgaps: keep <code>session.upload_progress.enabled=0</code> and turn off FastCGI connection reuse.</li>
+<li><b>If you're on PHP 8.1 or older,</b> plan the upgrade now. Those versions get no fixes from PHP at all.</li>
+<li><b>Mark the calendar:</b> security support for PHP 8.2 ends December 31, 2026.</li>
+<li><b>Check your logs</b> back to October 20 for PHP worker crashes, which can be a sign someone was probing.</li>
+</ol>
+
+<h2>On shared hosting? Ask your host three questions</h2>
+<ul>
+<li>Have you installed the November 19 PHP releases on my server?</li>
+<li>Which PHP version is my account actually running right now?</li>
+<li>If I'm on 8.1 or older, what's your plan and date for moving me?</li>
+</ul>
+
+<h2>The part that actually hurts: old plugins</h2>
+<p>The update itself takes minutes. What breaks is the ten-year-old plugin, template or custom snippet that was never written for newer PHP. That's why so many WordPress and Joomla sites sit on old versions: someone tried an upgrade once, the site broke, and nobody went back.</p>
+<div class="box good"><b>How I handle it across ~550 sites</b><p>Copy the site to staging, switch the copy to the new PHP version, and check the error log and key pages. Fix or replace what breaks, then switch the live site. Most sites move in under an hour. The few that don't are the ones that needed attention anyway.</p></div>
+
+<div class="cta"><h2>Not sure what PHP your site runs?</h2><p>I'll check your PHP version, update it, and tell you up front what an upgrade might break on WordPress or Joomla. Fixed price, no retainer.</p><a href="../index.html#contact">Get in touch</a></div>
+<section class="src"><h2 style="font-size:18px">Sources</h2><ul><li><a href="https://www.rescana.com/post/php-security-releases-8-5-13-8-4-28-8-3-37-8-2-36-and-php-8-6-0-patch-now">PHP security releases 8.5.13, 8.4.28, 8.3.37, 8.2.36 and 8.6.0 (Rescana)</a></li><li><a href="https://bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs">PHP security updates fix 18 flaws, including critical RCE bugs (BleepingComputer)</a></li><li><a href="https://semgrep.dev/blog/2026/php-runtime-vulnerabilities-november-2026/">PHP Under Fire: 18 Vulnerabilities Strike at the Runtime (Semgrep)</a></li><li><a href="https://theregister.com/patches/2026/11/18/another-critical-php-security-release-has-dropped/5310911">Another critical PHP security release has dropped (The Register)</a></li></ul></section>
+</main>
+<footer>© 2026 Aaron D. Boddy · Spring, TX (Houston)</footer>
+</body>
+</html>

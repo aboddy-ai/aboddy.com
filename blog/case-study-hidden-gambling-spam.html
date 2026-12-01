@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PGKNCTKC29"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PGKNCTKC29');</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Study Hidden Gambling Spam</title>
+<meta name="description" content="The site looked perfectly normal to its owner. To Google, it was full of casino pages. Here&#x27;s how this kind of hack hides, how we found and removed it, and how to check your own site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://aboddy.com/blog/case-study-hidden-gambling-spam.html">
+<link rel="stylesheet" href="blog.css">
+</head>
+<body style="--accent:#ff4fa3">
+<header class="top">
+  <nav aria-label="Site"><a href="../index.html">← Aaron Boddy</a><a href="../index.html#writing">All articles</a></nav>
+  <div class="in">
+    <span class="tag">Case study</span>
+    <h1>Case Study: The Gambling Spam Only Google Could See</h1>
+    <p class="dek">The site looked perfectly normal to its owner. To Google, it was full of casino pages. Here's how this kind of hack hides, how we found and removed it, and how to check your own site.</p>
+    <div class="meta"><span class="av" role="img" aria-label="Aaron Boddy"></span><span>Aaron Boddy · Dec 1, 2026 · 3 min read</span></div>
+  </div>
+</header>
+<main>
+
+<div class="box key"><b>The short version</b><p>Search Google for <code>site:yourdomain.com casino</code> or <code>site:yourdomain.com slot</code>. If anything comes up that you didn't write, your site has probably been hacked, even if it looks fine when you visit it.</p></div>
+
+<h2>A hack designed not to be noticed</h2>
+<p>Most people picture a hacked site as a defaced homepage. The hacks that make attackers money are the quiet ones. In August, after a wave of attacks on a popular Joomla editor plugin, gambling spam pages started turning up on a few of the sites I manage.</p>
+<p>On one of them, the owner and the team saw a normal website. Google saw something else entirely.</p>
+
+<h2>How the trick works</h2>
+<p>This is called cloaking. The attacker plants files and rewrite rules that check who's asking for the page. A normal visitor gets the real site. Google's crawler gets pages stuffed with casino and slot-game links.</p>
+<p>The point is to borrow your site's reputation in Google to rank the attacker's gambling pages. You pay for it in lost trust: your search listings fill with spam, and Google may warn people away from your site.</p>
+
+<h2>What we found</h2>
+<ul>
+<li>Rewrite rules that sent search engine visitors to different content than humans got</li>
+<li>Folders of spam pages and images dropped among the site's real files</li>
+<li>Fake folders named to look like normal WordPress system folders, sitting on sites that weren't even WordPress</li>
+<li>Backdoor files left behind to reinstall everything after a cleanup</li>
+</ul>
+
+<h2>How it was cleaned up</h2>
+<ol>
+<li><b>Closed the way in.</b> Patched the vulnerable plugin and tightened server isolation so one site couldn't reach another.</li>
+<li><b>Removed the planted files and rules</b>, including the backdoors. Deleting the spam pages alone just means they come back.</li>
+<li><b>Checked the site the way Google sees it,</b> not just in a browser, to confirm the cloaking was gone.</li>
+<li><b>Added automatic sweeps</b> that look for these spam folders and fake system folders on every account, so reinfection gets caught early.</li>
+<li><b>Cleaned up search results.</b> Asked Google to recrawl, and used Search Console's removal tool for the spam pages still showing up.</li>
+</ol>
+
+<div class="box warn"><b>Why "it looks fine to me" isn't proof</b><p>Cloaking is built so the owner never sees it. Your own visits, your team's visits and a quick look on your phone will all show the normal site. You have to check what search engines see.</p></div>
+
+<h2>Check your own site</h2>
+<ul class="checks">
+<li><span><b>Search Google</b> for <code>site:yourdomain.com</code> plus words like casino, slot, betting or pills.</span></li>
+<li><span><b>Open Google Search Console</b> and look at the Pages report. A sudden jump in indexed pages you didn't create is a red flag.</span></li>
+<li><span><b>Check Security Issues in Search Console.</b> Google will often tell you directly.</span></li>
+<li><span><b>Look for unfamiliar folders</b> in your hosting file manager, especially oddly named ones at the top level.</span></li>
+<li><span><b>Keep plugins and extensions updated.</b> That's how they got in here.</span></li>
+</ul>
+
+<div class="cta"><h2>Seeing strange pages in Google for your site?</h2><p>I'll find what's been planted, remove it, close the hole it came through, and walk you through getting Google to drop the spam pages. Fixed price.</p><a href="../index.html#contact">Get in touch</a></div>
+
+</main>
+<footer>© 2026 Aaron D. Boddy · Spring, TX (Houston)</footer>
+</body>
+</html>

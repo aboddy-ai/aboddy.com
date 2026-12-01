@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PGKNCTKC29"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PGKNCTKC29');</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Study Joomla Server Hack</title>
+<meta name="description" content="One editor plugin flaw let attackers upload backdoors to client sites. Three server settings let it spread. Here&#x27;s how it was contained and what changed after.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://aboddy.com/blog/case-study-joomla-jce-server-hack.html">
+<link rel="stylesheet" href="blog.css">
+</head>
+<body style="--accent:#ff4fa3">
+<header class="top">
+  <nav aria-label="Site"><a href="../index.html">← Aaron Boddy</a><a href="../index.html#writing">All articles</a></nav>
+  <div class="in">
+    <span class="tag">Case study</span>
+    <h1>Case Study: Cleaning Up a Server-Wide Joomla Hack</h1>
+    <p class="dek">One editor plugin flaw let attackers upload backdoors to client sites. Three server settings let it spread. Here's how it was contained and what changed after.</p>
+    <div class="meta"><span class="av" role="img" aria-label="Aaron Boddy"></span><span>Aaron Boddy · Nov 30, 2026 · 3 min read</span></div>
+  </div>
+</header>
+<main>
+
+<div class="figs">
+<div><strong>CVSS 10</strong><span>the highest severity score there is</span></div>
+<div><strong>2</strong><span>hosting servers hit</span></div>
+<div><strong>~550</strong><span>client sites to protect</span></div>
+<div><strong>30 min</strong><span>between automated cleanup sweeps</span></div>
+</div>
+
+<h2>The flaw</h2>
+<p>In June 2026, a critical hole was published in JCE, the most widely installed editor extension for Joomla. Every version from 1.0.0 through 2.9.99.4 let someone who wasn't logged in create editor profiles, and from there upload and run their own PHP code on the site. It's tracked as CVE-2026-48907. The fix shipped in version 2.9.99.5.</p>
+<p>Attackers moved quickly. Government agencies issued warnings, and some reported their own sites being hit.</p>
+
+<h2>What we found</h2>
+<p>Starting around June 8–9, client Joomla sites on both of the hosting servers I run began picking up backdoors. The cleanup turned up:</p>
+<ul>
+<li>Malicious <code>.htaccess</code> files rewritten to serve the attacker's code</li>
+<li><code>.shtml</code> "dropper" files used to plant more files</li>
+<li>Webshells with random hash-style names, some password-protected</li>
+<li>Later, in August, gambling spam pages quietly added to a few accounts to hijack their search rankings</li>
+</ul>
+
+<h2>Why one plugin became a server problem</h2>
+<p>A hacked site is bad. A hacked site that can reach its neighbors is much worse. Three cPanel isolation settings were off on both servers: PHP's home-directory restriction, jailed shells by default, and Apache jailing. On top of that, Apache followed symbolic links without checking who owned them.</p>
+<p>Together, that meant code running in one account could see into others. One unpatched site could become a doorway to many.</p>
+
+<h2>What we did</h2>
+<ol>
+<li><b>Patched JCE everywhere</b>, then downgraded sites that no longer needed the Pro version to the free core.</li>
+<li><b>Turned on the isolation settings</b> on both servers and limited symbolic links to files the same user owns.</li>
+<li><b>Wrote a cleanup script</b> that sweeps every account for known backdoor patterns on a schedule, and pauses when the server is under load.</li>
+<li><b>Added layers:</b> firewall rules (ModSecurity), malware alerts (Imunify360), a nightly scan email, and a block on running PHP from upload and media folders.</li>
+<li><b>Kept watching.</b> The August spam pages came after the main cleanup, and the sweeps and alerts are what caught them.</li>
+</ol>
+
+<div class="box warn"><b>The mistake worth sharing</b><p>An early version of the script tried to catch "images that are secretly PHP" by checking file types. It flagged real images and deleted them, and those sites started throwing 500 errors.</p><p>The fix was a rule I now follow everywhere: automation only deletes what's unmistakable. Anything ambiguous, like an infected core file, gets flagged for a person to review.</p></div>
+
+<h2>What this means for your site</h2>
+<ul class="checks">
+<li><span><b>Update extensions within days, not months.</b> This attack was simple once published. Old versions were the target.</span></li>
+<li><span><b>On shared hosting, your neighbors matter.</b> Ask your host whether accounts are isolated from each other.</span></li>
+<li><span><b>Block PHP in upload folders.</b> Images and PDFs never need to run code.</span></li>
+<li><span><b>Watch after the cleanup.</b> Reinfection usually comes from a backdoor nobody found the first time.</span></li>
+<li><span><b>Keep backups off the server.</b> If the server is compromised, backups stored on it are too.</span></li>
+</ul>
+
+<div class="cta"><h2>Think your site has been hacked?</h2><p>I clean up hacked WordPress and Joomla sites, close the hole they came through, and harden the server so it doesn't happen again. Fixed price.</p><a href="../index.html#contact">Get in touch</a></div>
+<section class="src"><h2 style="font-size:18px">Sources</h2><ul><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-48907">CVE-2026-48907 (NIST National Vulnerability Database)</a></li><li><a href="https://www.sonicwall.com/blog/joomla-content-editor-remote-code-execution">Joomla Content Editor Remote Code Execution (SonicWall)</a></li><li><a href="https://nacsa.gov.my/advisory12.php">Critical Unauthenticated RCE in JCE, CVE-2026-48907 (NACSA)</a></li><li><a href="https://www.yeswehack.com/news/rce-joomla-content-editor-extension">CVE-2026-48907: Unauthenticated RCE in the Joomla Content Editor extension (YesWeHack)</a></li></ul></section>
+</main>
+<footer>© 2026 Aaron D. Boddy · Spring, TX (Houston)</footer>
+</body>
+</html>
