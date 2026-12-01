@@ -1,0 +1,28 @@
+# Aaron Boddy
+
+> White-label web, AI and search help for agencies and businesses that know they need AI but don't know where to start. Web team lead who keeps about 550 client websites running, builds AI agents and automations (Claude, MCP, n8n, Zapier), and does SEO, GEO and AIO. Based in Spring, TX (Houston). U.S. Air Force veteran.
+
+## Services
+
+- White-label AI: finding where AI fits, Claude and ChatGPT tools, agents, MCP servers, n8n and Zapier automations
+- SEO, GEO and AIO: technical SEO, schema and entity data, AI crawler access, getting cited in AI answers (Bruce Clay SEO training)
+- Joomla and WordPress: builds in YOOtheme, Elementor, Divi, WPBakery, Gutenberg and custom themes; migrations; speed fixes
+- Hosting and security: cPanel/WHM, hacked-site cleanup, server hardening, DNS
+
+## Articles
+
+- [Your AI-Built Website Probably Skipped These 15 Things](https://aboddy.com/blog/ai-built-website-checklist.html): AI builders get you a good-looking site in an afternoon. The problems are the things nobody asked it for, so nobody checked.
+- [Case Study: Letting AI Work in Client Sites Without Ever Seeing a Password](https://aboddy.com/blog/case-study-ai-admin-without-passwords.html): AI can do real admin work in a website's back end. The hard part is doing it safely. Here's the setup I built: one-hour logins, a separate browser, and an AI that never touches a credential.
+- [Case Study: The Gambling Spam Only Google Could See](https://aboddy.com/blog/case-study-hidden-gambling-spam.html): The site looked perfectly normal to its owner. To Google, it was full of casino pages. Here's how this kind of hack hides, how we found and removed it, and how to check your own site.
+- [Case Study: Cleaning Up a Server-Wide Joomla Hack](https://aboddy.com/blog/case-study-joomla-jce-server-hack.html): One editor plugin flaw let attackers upload backdoors to client sites. Three server settings let it spread. Here's how it was contained and what changed after.
+- [Case Study: Replacing $34,000 a Year in Software With Tools That Cost $780](https://aboddy.com/blog/case-study-replacing-34k-software.html): Two subscriptions, two in-house replacements built with AI in about 14 weeks, and both do more than the tools they replaced.
+- [Case Study: 1 in 5 Sites Had Lost Their Speed Boost and Nobody Noticed](https://aboddy.com/blog/case-study-silent-speed-problem.html): A nightly check across 453 Joomla sites found caching quietly switched off on 102 of them. Here's how it happened, how it's fixed automatically now, and how to check your own site.
+- [How to Find the Work in Your Business That AI Can Actually Do](https://aboddy.com/blog/find-work-ai-can-do.html): Skip the tool shopping. Start with last week's to-do list, score it, and automate the one job that's frequent, boring and low-risk.
+- [PHP's November Security Release: What Site Owners Should Do This Week](https://aboddy.com/blog/php-november-2026-security-release.html): Seven critical flaws, all fixed by one update. Here's who is actually exposed, what to check, and what to ask your host.
+- [What a Good AI Prompt Looks Like (Before and After)](https://aboddy.com/blog/what-a-good-ai-prompt-looks-like.html): Most bad AI output comes from a bad brief. Here are three real-world prompts, rewritten the way I'd hand work to a new hire.
+
+## Links
+
+- [Home](https://aboddy.com/)
+- [GitHub](https://github.com/aboddy-ai)
+- Email: aarondboddy@gmail.com
