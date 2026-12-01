@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PGKNCTKC29"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PGKNCTKC29');</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why You Will Fail 10DLC the First Try | Aaron Boddy</title>
+<meta name="description" content="Most A2P 10DLC texting registrations get rejected the first time, and it's usually the website, not the paperwork. Here are the mistakes reviewers catch and how to pass the first time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://aboddy.com/blog/why-you-will-fail-10dlc-the-first-try.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Why You Will Fail 10DLC the First Try">
+<meta property="og:description" content="Most 10DLC texting registrations get rejected the first time, and it's usually the website. Here's what reviewers catch and how to pass.">
+<meta property="og:url" content="https://aboddy.com/blog/why-you-will-fail-10dlc-the-first-try.html">
+<link rel="stylesheet" href="blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Why You Will Fail 10DLC the First Try","datePublished":"2026-12-01","author":{"@type":"Person","name":"Aaron Boddy","url":"https://aboddy.com"},"mainEntityOfPage":"https://aboddy.com/blog/why-you-will-fail-10dlc-the-first-try.html"}</script>
+</head>
+<body style="--accent:#22c55e">
+<header class="top">
+  <nav aria-label="Site"><a href="../index.html">← Aaron Boddy</a><a href="../index.html#writing">All articles</a></nav>
+  <div class="in">
+    <span class="tag">Guide</span>
+    <h1>Why You Will Fail 10DLC the First Try</h1>
+    <p class="dek">Most A2P 10DLC texting registrations get rejected the first time, and it's usually the website, not the paperwork. Here are the mistakes reviewers catch and how to pass the first time.</p>
+    <div class="meta"><span class="av" role="img" aria-label="Aaron Boddy"></span><span>Aaron Boddy · Dec 1, 2026 · 5 min read</span></div>
+  </div>
+</header>
+<main>
+
+<div class="box key"><b>The short version</b><p>Reviewers compare your registration to your website word for word. If the site doesn't show the exact opt-in, privacy language and terms your application describes, you get rejected. Fix the website first, then write the application to match it.</p></div>
+
+<h2>What 10DLC is, and why it's suddenly your problem</h2>
+<p>If your business texts customers from a regular 10-digit number through RingCentral, Twilio, GoHighLevel, Zoho Voice or a similar platform, US carriers require you to register that traffic first. That registration is called A2P 10DLC (application-to-person, 10-digit long code). You register your business (the brand) and what you'll text about (the campaign), and a reviewer checks it before carriers let your messages through.</p>
+<p>I handle the website side of this for home technology and service businesses. Almost every one of them failed the first time, and it was rarely because they did something shady. They failed because the reviewer couldn't find proof on the website of what the application claimed.</p>
+
+<h2>Reason 1: Your opt-in checkbox is wrong</h2>
+<p>This is the most common failure. Reviewers want to see the form where customers agree to receive texts, and they're strict about how that agreement works.</p>
+<ul>
+<li><b>It's pre-checked.</b> Consent has to be an active choice. A box that's already ticked fails. Twilio rejects this as error 30925.</li>
+<li><b>It's required.</b> If the form won't submit without agreeing to texts, consent isn't really optional. Make the box optional.</li>
+<li><b>It's bundled with something else.</b> "I agree to the Terms and to receive texts" in one box fails. SMS consent gets its own box.</li>
+<li><b>The wording is thin.</b> The text next to the box needs your business name, what you'll text about, how often, "Message and data rates may apply," how to stop (reply STOP), how to get help (reply HELP), and links to your Privacy Policy and Terms. Missing pieces trigger Twilio error 30924. Newer codes call out a missing rates line or missing help instructions on their own.</li>
+</ul>
+<div class="box"><b>Wording that passes</b><p>"By checking this box, I agree to receive text messages from [Business] about appointments, service updates and my inquiry at the number provided. Up to 4 messages per month. Message and data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. Privacy Policy | SMS Terms"</p></div>
+
+<h2>Reason 2: Your privacy policy doesn't say the magic sentence</h2>
+<p>A generic privacy policy isn't enough. It needs a texting section that says, in plain words, that mobile numbers and SMS opt-in data are not shared, sold or rented to third parties or affiliates for marketing or promotional purposes.</p>
+<p>Two things quietly break this:</p>
+<ul>
+<li><b>A contradiction elsewhere in the policy.</b> If another paragraph says you "may share information with partners for marketing," the reviewer sees a conflict. Carve texting out explicitly.</li>
+<li><b>The policy is hard to find.</b> It needs to be public, linked in the footer of every page, and loading normally. A missing or unreachable policy is its own rejection: Twilio error 30908, or 30933 when there's no policy link at all.</li>
+</ul>
+
+<h2>Reason 3: You don't have SMS terms</h2>
+<p>Many providers now want a Terms and Conditions link as well as a Privacy Policy link (Twilio error 30934 if it's missing). The easiest fix is a short, public SMS Terms page that covers:</p>
+<ul>
+<li>What you text about, with one sample message</li>
+<li>How people opt in, and that consent isn't required to buy</li>
+<li>How often you'll text</li>
+<li>"Message and data rates may apply"</li>
+<li>Reply STOP to opt out, reply HELP for help, plus a phone number or email</li>
+<li>Carriers aren't liable for delayed or undelivered messages</li>
+<li>A link back to the Privacy Policy</li>
+</ul>
+
+<h2>Reason 4: Your application and your website disagree</h2>
+<p>This is the one people never see coming. The reviewer reads your campaign description, then checks the site, line by line.</p>
+<ul>
+<li>The application says customers opt in "verbally or by texting a keyword," but the site only shows a web form.</li>
+<li>The application says "marketing and promotions," but the checkbox only mentions appointment reminders.</li>
+<li>The application says "message frequency varies," and the site says nothing about frequency at all.</li>
+<li>The sample messages don't include your business name or "Reply STOP to opt out."</li>
+</ul>
+<p>Pick what you'll actually send, put it on the site, and then write the application to describe exactly that. If you're unsure, the safest campaign to start with is customer care: appointment reminders and service updates, opt-in through a website form, a stated frequency such as "up to 4 messages per month."</p>
+
+<h2>Reason 5: The reviewer can't verify your business</h2>
+<ul>
+<li>The business name on your website doesn't match the legal name or DBA on your registration (your EIN record).</li>
+<li>The phone number, email or address differs between the header, the footer, the contact page and the privacy policy.</li>
+<li>The site is thin, parked, "coming soon," or not on HTTPS.</li>
+</ul>
+<p>Make the business identity boringly consistent everywhere.</p>
+
+<h2>Reason 6: Too many places to opt in</h2>
+<p>Some platforms have their own rules. GoHighLevel's guided setup, for example, can expect its chat widget to be the only place on your site where people opt in to texts. If you also have SMS checkboxes on other forms, the campaign can fail for having multiple opt-in sources. And if the widget on the site isn't the one the setup generated, it can fail as "out of date." Follow your platform's flow exactly.</p>
+
+<h2>Why the first try matters</h2>
+<p>Rejections aren't free. Each review can carry a vetting fee, some rejection types can't be resubmitted at all, and platforms such as HighLevel cap how many times you can try before you're stuck. Meanwhile your texts aren't going out. It's much cheaper to get the website right before you submit.</p>
+
+<h2>The checklist before you hit submit</h2>
+<ol>
+<li>Every form that collects a phone number has a separate, optional, unchecked SMS box with the full disclosure and both links.</li>
+<li>The Privacy Policy has the no-sharing sentence, no contradictions, and is linked in the footer.</li>
+<li>A public SMS Terms page exists and is linked in the footer.</li>
+<li>Business name, phone, email and address match everywhere, including your registration.</li>
+<li>Submit a test with the box unchecked (it should still go through) and one with it checked (the consent should show up in your form notification).</li>
+<li>Write the campaign description, sample messages and opt-in description to match the site exactly. Include your business name and "Reply STOP to opt out" in every sample.</li>
+</ol>
+
+<div class="cta"><h2>Getting rejected on 10DLC?</h2><p>I fix the website side for businesses and agencies, white-label if you need it: opt-in forms on WordPress, Joomla, Zoho Forms and more, privacy policy and SMS terms pages, and the exact wording your application should use so it matches.</p><a href="../index.html#contact">Get in touch</a></div>
+
+<p class="src">Error codes referenced are from Twilio's A2P 10DLC documentation as of December 2026. Carriers and platforms update these rules often, so always check your provider's current guidance before resubmitting.</p>
+
+</main>
+<footer>© 2026 Aaron D. Boddy · Spring, TX (Houston)</footer>
+</body>
+</html>
