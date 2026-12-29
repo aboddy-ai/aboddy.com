@@ -24,6 +24,6 @@
     { "name": "FORM_LIMIT", "namespace_id": "5101", "simple": { "limit": 5, "period": 60 } }
   ],
   // Optional spam check: add the Turnstile site key here and the secret as TURNSTILE_SECRET.
-  "vars": { "TURNSTILE_SITEKEY": "" },
+  "vars": { "TURNSTILE_SITEKEY": "0x4AAAAAAHIbVXzWXKPSnjZU" },
   "observability": { "enabled": true }
 }

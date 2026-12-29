@@ -21,7 +21,7 @@
    COLOUR warm paper, plum ink, softened tangerine, mint, butter, rose, sky and lime
    TYPE Archivo expanded black for headlines (uppercase), Hanken Grotesk for text
    LAYOUT numbered sections, label left and copy right, square edges, flat color blocks */
-:root{color-scheme:light dark;--bg:light-dark(#f6f1e8,#17101c);--ink:light-dark(#2b1631,#f4ecf3);--soft:light-dark(#5e4e63,#cbbccd);--line:light-dark(#e2d7c8,#33263a);--card:light-dark(#fffdf8,#21182a);--hero:#1b3f7a;--herobg:linear-gradient(135deg,#0c1b3a 0%,#13306a 60%,#1b4a8f 100%);--heroink:#ffffff;--mint:#a6e3cc;--sun:#f2dc84;--pink:#efadcd;--sky:#a7cdf0;--lime:#d3e69a;--plum:#2b1631;--grape:#123a46}
+:root{color-scheme:light dark;--bg:light-dark(#f6f1e8,#17101c);--ink:light-dark(#2b1631,#f4ecf3);--soft:light-dark(#5e4e63,#cbbccd);--line:light-dark(#e2d7c8,#33263a);--card:light-dark(#fffdf8,#21182a);--hero:#1b3f7a;--herotext:light-dark(#1b3f7a,#8cbcff);--herobg:linear-gradient(135deg,#0c1b3a 0%,#13306a 60%,#1b4a8f 100%);--heroink:#ffffff;--mint:#a6e3cc;--sun:#f2dc84;--pink:#efadcd;--sky:#a7cdf0;--lime:#d3e69a;--plum:#2b1631;--grape:#123a46}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -94,12 +94,12 @@ nav ul li:last-child a:hover{background:var(--pink);color:var(--plum)}
 .cw{background:var(--card);border-block:2px solid var(--line)}
 .cwg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--line);border-left:2px solid var(--line)}
 .cwg div{padding:20px 22px;background:var(--bg);border-right:2px solid var(--line);border-bottom:2px solid var(--line)}
-.cwg strong{display:block;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(30px,3.2vw,42px);color:var(--hero);line-height:1.05}
+.cwg strong{display:block;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(30px,3.2vw,42px);color:var(--herotext);line-height:1.05}
 .cwg span{font-weight:600;font-size:15px}
 .wins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--plum);border:2px solid var(--plum)}
 .win{background:var(--card);padding:22px 22px 20px;display:flex;flex-direction:column;gap:8px}
 .win .k{font:800 11px Archivo,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
-.win .n{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(26px,2.6vw,34px);line-height:1.05;color:var(--hero)}
+.win .n{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(26px,2.6vw,34px);line-height:1.05;color:var(--herotext)}
 .win h3{font-size:16px;letter-spacing:0}
 .win p{margin:0;font-size:15px}
 .win dl{margin:4px 0 0;display:grid;gap:6px}
@@ -308,7 +308,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .roster{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:2px;background:var(--plum);border:2px solid var(--plum);margin-top:36px}
 .roster div{background:var(--card);padding:22px}
 .roster h3{font-size:16px;margin-bottom:6px;display:flex;flex-direction:column-reverse;gap:6px}
-.roster h3 i{font-style:normal;color:var(--hero);font-size:11px;letter-spacing:.08em}
+.roster h3 i{font-style:normal;color:var(--herotext);font-size:11px;letter-spacing:.08em}
 .roster p{margin:0 0 10px;font-size:14.5px;color:var(--soft)}
 .roster ul{margin:0;padding-left:18px;font-size:15px}
 .roster li{margin:3px 0}
