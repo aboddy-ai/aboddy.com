@@ -21,7 +21,7 @@
    COLOUR warm paper, plum ink, softened tangerine, mint, butter, rose, sky and lime
    TYPE Archivo expanded black for headlines (uppercase), Hanken Grotesk for text
    LAYOUT numbered sections, label left and copy right, square edges, flat color blocks */
-:root{color-scheme:light dark;--bg:light-dark(#f6f1e8,#17101c);--ink:light-dark(#2b1631,#f4ecf3);--soft:light-dark(#5e4e63,#cbbccd);--line:light-dark(#e2d7c8,#33263a);--card:light-dark(#fffdf8,#21182a);--hero:#4a36d8;--heroink:#ffffff;--mint:#a6e3cc;--sun:#f2dc84;--pink:#efadcd;--sky:#a7cdf0;--lime:#d3e69a;--plum:#2b1631;--grape:#123a46}
+:root{color-scheme:light dark;--bg:light-dark(#f6f1e8,#17101c);--ink:light-dark(#2b1631,#f4ecf3);--soft:light-dark(#5e4e63,#cbbccd);--line:light-dark(#e2d7c8,#33263a);--card:light-dark(#fffdf8,#21182a);--hero:#1b3f7a;--herobg:linear-gradient(135deg,#0c1b3a 0%,#13306a 60%,#1b4a8f 100%);--heroink:#ffffff;--mint:#a6e3cc;--sun:#f2dc84;--pink:#efadcd;--sky:#a7cdf0;--lime:#d3e69a;--plum:#2b1631;--grape:#123a46}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -33,7 +33,7 @@ h1,h2,h3{font-family:Archivo,"Arial Black",sans-serif;font-stretch:125%;font-wei
 .band{padding-block:clamp(44px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .lbl{font:800 13px/1.2 Archivo,sans-serif;font-stretch:110%;letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px;display:flex;gap:10px;align-items:baseline}
 .lbl b{font-weight:900;color:var(--soft)}
-.hero{background:var(--hero);color:var(--heroink);padding-top:18px}
+.hero{background:var(--herobg);color:var(--heroink);padding-top:18px}
 nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin-bottom:clamp(28px,5vw,64px)}
 .logo{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:18px;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:10px;letter-spacing:.01em}
 .logo i{width:28px;height:28px;background:var(--plum);display:grid;place-items:center;color:var(--sun);font-style:normal;font-size:12px}
@@ -139,7 +139,7 @@ nav ul li:last-child a:hover{background:var(--pink);color:var(--plum)}
 .kit div{border-bottom:2px solid var(--line);padding:14px 0}
 .kit b{display:block;margin-bottom:4px;font:800 13px Archivo,sans-serif;font-stretch:110%;letter-spacing:.06em;text-transform:uppercase}
 .kit span{color:var(--soft);font-size:16px}
-.contact{background:var(--hero);color:var(--heroink)}
+.contact{background:var(--herobg);color:var(--heroink)}
 .cbox{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:center}
 .contact h2{font-size:clamp(36px,5.4vw,72px)}
 .contact p{font-size:19px;font-weight:500;max-width:30em}
@@ -378,7 +378,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <article class="prod" style="--c:var(--hero)">
         <div class="screen real"><span class="devbadge">In development</span><div class="ui" aria-hidden="true" style="height:auto;min-height:220px"><div class="rail"><b></b><i class="on"></i><i></i><i></i></div><div class="pane">
           <span class="t">Smart Layouts · Choose a section</span>
-          <div class="imgs"><div style="background:linear-gradient(135deg,#a7cdf0,#4a36d8)"><span>hero</span></div><div style="background:linear-gradient(135deg,#a6e3cc,#123a46)"><span>services</span></div><div style="background:linear-gradient(135deg,#f2dc84,#ef9468)"><span>gallery</span></div><div style="background:linear-gradient(135deg,#efadcd,#4a36d8)"><span>reviews</span></div><div style="background:linear-gradient(135deg,#d3e69a,#123a46)"><span>brands</span></div><div style="background:linear-gradient(135deg,#a7cdf0,#efadcd)"><span>FAQ</span></div><div style="background:linear-gradient(135deg,#f2dc84,#a6e3cc)"><span>contact</span></div><div style="background:linear-gradient(135deg,#4a36d8,#efadcd)"><span>CTA</span></div></div>
+          <div class="imgs"><div style="background:linear-gradient(135deg,#a7cdf0,#1b3f7a)"><span>hero</span></div><div style="background:linear-gradient(135deg,#a6e3cc,#123a46)"><span>services</span></div><div style="background:linear-gradient(135deg,#f2dc84,#ef9468)"><span>gallery</span></div><div style="background:linear-gradient(135deg,#efadcd,#1b3f7a)"><span>reviews</span></div><div style="background:linear-gradient(135deg,#d3e69a,#123a46)"><span>brands</span></div><div style="background:linear-gradient(135deg,#a7cdf0,#efadcd)"><span>FAQ</span></div><div style="background:linear-gradient(135deg,#f2dc84,#a6e3cc)"><span>contact</span></div><div style="background:linear-gradient(135deg,#1b3f7a,#efadcd)"><span>CTA</span></div></div>
           <div class="chipz"><span class="g">On brand</span><span>Mobile ready</span><span>SEO built in</span></div>
         </div></div></div>
         <div class="body"><h3>Smart Layouts: Page Layout Product (Rebuild)</h3><p class="one">An add-on product that gives client sites ready-made, on-brand page layouts.</p><p class="cap2">Illustration. In development, not yet in production.</p>
