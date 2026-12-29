@@ -107,8 +107,8 @@ async function handleContact(request, env) {
   try {
     await env.EMAIL.send(new EmailMessage(FROM, TO, raw));
   } catch (e) {
-    console.error("contact send failed", e && e.message);
-    return json({ ok: false, error: "The message didn't send. Try again in a few minutes, or message me on Indeed or GitHub." }, 502);
+    console.error("contact send failed", e && e.code, e && e.message);
+    return json({ ok: false, error: "The message didn't send. Try again in a few minutes, or message me on Indeed or GitHub.", detail: String((e && e.message) || e).slice(0, 200) }, 502);
   }
   return json({ ok: true });
 }
