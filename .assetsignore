@@ -6,3 +6,7 @@
 wrangler.jsonc
 README.md
 *.zip
+src/
+package.json
+package-lock.json
+.dev.vars

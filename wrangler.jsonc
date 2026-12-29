@@ -1,6 +1,8 @@
 {
-  // aboddy.com: static portfolio served from Cloudflare Workers static assets.
+  // aboddy.com: static portfolio served from Cloudflare Workers static assets,
+  // plus src/worker.js for the contact form (/api/contact).
   "name": "aboddy-com",
+  "main": "src/worker.js",
   "compatibility_date": "2026-11-01",
   "workers_dev": false,
   "preview_urls": false,
@@ -9,6 +11,19 @@
   ],
   "assets": {
     "directory": "./",
-    "not_found_handling": "none"
-  }
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    "run_worker_first": ["/api/*"]
+  },
+  // Sends only to the verified Email Routing address. contact@aboddy.com is the sender.
+  "send_email": [
+    { "name": "EMAIL", "destination_address": "aarondboddy@gmail.com" }
+  ],
+  // 5 messages a minute per connection.
+  "ratelimits": [
+    { "name": "FORM_LIMIT", "namespace_id": "5101", "simple": { "limit": 5, "period": 60 } }
+  ],
+  // Optional spam check: add the Turnstile site key here and the secret as TURNSTILE_SECRET.
+  "vars": { "TURNSTILE_SITEKEY": "" },
+  "observability": { "enabled": true }
 }

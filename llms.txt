@@ -16,6 +16,8 @@
 - Media Library: AI-tagged asset platform that replaced a $28,000-a-year tool for about $720 a year
 - SiteWatch: hourly uptime, SSL and DNS monitoring that replaced a $6,000-a-year service for about $60 a year
 - Server Gate: one-hour admin logins so people and AI agents never handle passwords
+- Smart Layouts rebuild (in development): a photoreal 360 showroom builder where dealers tick the brands they sell and products appear in each room
+- getwashi (side project, in development): a website firewall and shared block list that stops cloning and scrapers without blocking search or AI crawlers; WordPress plugin v0.4.0 in testing
 
 ## Roles
 
@@ -51,4 +53,4 @@
 - [Home](https://aboddy.com/)
 - [Résumé](https://aboddy.com/resume.html)
 - [GitHub](https://github.com/aboddy-ai)
-- Email: aarondboddy@gmail.com
+- Contact: https://aboddy.com/#contact (contact form)

@@ -164,6 +164,34 @@ nav ul li:last-child a:hover{background:var(--pink);color:var(--plum)}
 .mail small{color:#d9ccdc;font-size:14px}
 footer{background:var(--plum);color:#d9ccdc;font-size:14px;padding:22px max(5vw,16px)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.prod.wide{grid-column:1/-1;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto}
+.prod.wide .screen{border-bottom:0;border-right:2px solid var(--plum)}
+.dev{display:inline-block;margin-right:6px;padding:2px 8px;background:var(--plum);color:var(--sun);font:800 11px Archivo,sans-serif;font-stretch:110%;letter-spacing:.08em;text-transform:uppercase}
+.ctaband{background:var(--plum);color:#fff;padding:22px max(5vw,16px)}
+.ctaband .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
+.ctaband p{margin:0;font:800 clamp(18px,2.2vw,24px)/1.25 Archivo,sans-serif}
+.ctaband p span{display:block;font:500 16px/1.4 "Hanken Grotesk",system-ui,sans-serif;color:#d9ccdc;margin-top:4px}
+.ctaband .btn{border-color:var(--sun);background:var(--sun);color:var(--plum)}
+.ctaband .btn:hover{background:var(--pink);border-color:var(--pink)}
+.cform{background:var(--plum);color:#fff;padding:26px;display:grid;gap:14px}
+.cform .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.cform label{display:grid;gap:6px;font:800 12px Archivo,sans-serif;font-stretch:110%;letter-spacing:.06em;text-transform:uppercase;color:#f2dc84}
+.cform label i{font-style:normal;font-weight:500;text-transform:none;letter-spacing:0;color:#d9ccdc}
+.cform input,.cform select,.cform textarea{font:500 16px/1.4 "Hanken Grotesk",system-ui,sans-serif;color:#2b1631;background:#fffdf8;border:2px solid #fffdf8;min-height:46px;padding:10px 12px;width:100%;border-radius:0}
+.cform textarea{min-height:130px;resize:vertical}
+.cform input:focus,.cform select:focus,.cform textarea:focus{outline:3px solid #f2dc84;outline-offset:1px}
+.cform [aria-invalid=true]{border-color:#ff9b8a}
+.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cform .btn{border-color:var(--sun);background:var(--sun);color:var(--plum);justify-self:start}
+.cform .btn:hover{background:var(--pink);border-color:var(--pink)}
+.cform .btn[disabled]{opacity:.6;cursor:wait}
+.cform .msg{margin:0;font-size:15px;min-height:1.4em}
+.cform .msg.err{color:#ffb4a6}.cform .msg.ok{color:#a6e3cc}
+.cform .fields{display:grid;gap:14px}.cform [hidden]{display:none!important}
+.cform small{color:#d9ccdc;font-size:14px}
+.cform .done{display:grid;gap:10px}.cform .done h3{font-size:24px;color:#f2dc84;margin:0}
+@media(max-width:820px){.prod.wide{grid-template-columns:minmax(0,1fr)}.prod.wide .screen{border-right:0;border-bottom:2px solid var(--plum)}}
+@media(max-width:560px){.cform .row{grid-template-columns:minmax(0,1fr)}}
 .ping{animation:ping 1.2s ease-out}
 .fx{position:relative;isolation:isolate}
 .fx>canvas.bg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;display:block}
@@ -361,6 +389,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   </div>
 </section>
 
+<aside class="ctaband" aria-label="Get in touch"><div class="wrap"><p>Have a site that's slow, broken or not ranking?<span>Send me the URL. I'll tell you what I'd fix first.</span></p><a class="btn" href="#contact" data-topic="fix">Ask for a fix list</a></div></aside>
+
 <section class="band svc fx" data-fx="night" id="roles">
   <div class="wrap">
     <div class="head">
@@ -390,9 +420,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <div class="win"><span class="k">Measure</span><h3>GA4, GTM and Search Console Cleanup</h3><p>Tracking you can trust: key events, consent, duplicate tags and ownership sorted out.</p></div>
       <div class="win"><span class="k">Automate</span><h3>AI Agents for Web Teams</h3><p>Claude skills and checks that take repeat QC, audits and intake off your team, with guardrails.</p></div>
     </div>
-    <p class="also" style="margin-top:18px"><a href="#contact">Tell me what you need →</a></p>
+    <p class="also" style="margin-top:18px"><a href="#contact" data-topic="contract">Tell me what you need →</a></p>
   </div>
 </section>
+
+<aside class="ctaband" aria-label="Get in touch"><div class="wrap"><p>Need hands on a project?<span>Hourly or fixed scope, with written findings you can hand to anyone.</span></p><a class="btn" href="#contact" data-topic="contract">Start a project</a></div></aside>
 
 <section class="band" id="how">
   <div class="wrap">
@@ -456,7 +488,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="wrap">
     <div class="head">
       <div><p class="lbl"><b>07</b>Tools</p><h2>Tools I built to fix recurring problems</h2></div>
-      <p>When the same problem keeps coming back, I build a tool for it. These run every day at the agency I work for, plus a side project. Screenshots are live, with client details swapped out.</p>
+      <p>When the same problem keeps coming back, I build a tool for it. These run every day at the agency I work for, plus two side projects and a rebuild still in development. Screenshots are live, with client details swapped out.</p>
     </div>
     <div class="prods">
       <article class="prod" style="--c:var(--sky)">
@@ -487,7 +519,23 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
           <div><dt>Result</dt><dd><b>About $60 a year to run</b> across 18+ releases, watching 460+ sites, with a white-label version built to sell.</dd></div></dl>
           <div class="tags"><span>Cloudflare Workers</span><span>Cron</span><span>Slack</span><span>PHP</span></div></div>
       </article>
-      <article class="prod" style="--c:var(--lime)">
+      <article class="prod" style="--c:var(--sky)">
+        <div class="screen real"><img class="shot" src="assets/shots/smart-layouts-rebuild.webp" alt="Photoreal 360 walkthrough of a kitchen and living room with lighting scene buttons, and the product setup screen with Lutron, Josh AI and Control4 checkboxes" loading="lazy" decoding="async" width="1125" height="703"></div>
+        <div class="body"><h3>Smart Layouts Rebuild: 360 Showroom Builder</h3><p class="one">Dealers tick the brands they sell and their products appear in a photoreal house visitors can walk through.</p><p class="cap2"><span class="dev">In development</span> Screenshot of the working build.</p>
+          <dl><div><dt>Problem</dt><dd>The current add-on gives dealers fixed page layouts. Visitors scroll past product grids and never see how the gear looks or works in a real room.</dd></div>
+          <div><dt>Building</dt><dd>A 360 walkthrough with daylight, shades-down and evening scenes, room-to-room movement, and clickable products with specs and a contact form. A setup screen places Lutron, Josh AI and Control4 products in every room from a few checkboxes.</dd></div>
+          <div><dt>Status</dt><dd><b>Not in production yet</b>, and it already does more than the product it replaces.</dd></div></dl>
+          <div class="tags"><span>three.js</span><span>360 panoramas</span><span>JavaScript</span><span>Product data</span></div></div>
+      </article>
+      <article class="prod" style="--c:var(--pink)">
+        <div class="screen real"><img class="shot" src="assets/shots/getwashi.webp" alt="getwashi product site with a live packet filter animation, and the getwashi WordPress plugin dashboard showing visits noted and blocks" loading="lazy" decoding="async" width="1125" height="703"></div>
+        <div class="body"><h3>getwashi: Website Firewall (Side Project)</h3><p class="one">Stops site cloning, fake-browser scrapers, probe storms and hotlinking without blocking Google, Bing or AI answer crawlers.</p><p class="cap2"><span class="dev">In development</span> Product site and WordPress plugin. Sample data, my address hidden.</p>
+          <dl><div><dt>Problem</dt><dd>Scrapers and site cloners copy whole sites and burn server resources, and most firewalls either miss them or block the search and AI crawlers you want.</dd></div>
+          <div><dt>Building</dt><dd>A WordPress plugin that watches for a week before it blocks, a shared block list that only lists an address once two separate networks report it, signed list files, and a feed for server firewalls.</dd></div>
+          <div><dt>Status</dt><dd><b>Plugin v0.4.0 in testing</b> on a dev site. Joomla and Drupal versions come next.</dd></div></dl>
+          <div class="tags"><span>WordPress plugin</span><span>PHP</span><span>Cloudflare Workers</span><span>D1</span><span>Security</span></div></div>
+      </article>
+      <article class="prod wide" style="--c:var(--lime)">
         <div class="screen real"><img class="shot" src="assets/shots/ggmetric.webp" alt="GGMetric home page showing holiday sales across five game stores" loading="lazy" decoding="async" width="1125" height="703"></div>
         <div class="body"><h3>GGMetric: Video Game Scoreboard (Side Project)</h3><p class="one">A game rating site that grades launches and calls flops before you buy.</p><p class="cap2">My own site, built and run on the side.</p>
           <dl><div><dt>Problem</dt><dd>Game scores are scattered across stores and review sites, and none of them warn you when a launch is likely to flop.</dd></div>
@@ -498,10 +546,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <div class="allapps">
       <h3>30+ Apps and Tools Shipped</h3>
       <p>A selection of the internal apps, tools and side projects I've built since moving the team onto AI-assisted development.</p>
-      <div class="applist"><span>1FHub</span><span>Pipeline</span><span>Media Library</span><span>SiteWatch</span><span>Fleet Updater</span><span>Smart Layouts (in dev)</span><span>Server Gate</span><span>Session Bridge</span><span>AI Site Check</span><span>Website Checkup</span><span>Company Wrapped</span><span>Web Team Wrapped</span><span>Review Widget v2</span><span>SEO Report Portal</span><span>Page Image Builder</span><span>QC Grader</span><span>SOP Library</span><span>Client Touchpoints</span><span>Team Triage Dashboard</span><span>Zoho Projects Sync</span><span>Cookie Banner Checker</span><span>SEM Landing Page Kit</span><span>Brand Asset Crawler</span><span>Launch Announcer</span><span>scan-jail</span><span>Malware Hunter</span><span>SiteWatch Cloud</span><span>GGMetric</span><span>Iron Frontier RTS</span><span>AI Made This Arcade</span></div>
+      <div class="applist"><span>1FHub</span><span>Pipeline</span><span>Media Library</span><span>SiteWatch</span><span>Fleet Updater</span><span>Smart Layouts rebuild (in dev)</span><span>getwashi Firewall</span><span>getwashi WordPress Plugin</span><span>Server Gate</span><span>Session Bridge</span><span>AI Site Check</span><span>Website Checkup</span><span>Company Wrapped</span><span>Web Team Wrapped</span><span>Review Widget v2</span><span>SEO Report Portal</span><span>Page Image Builder</span><span>QC Grader</span><span>SOP Library</span><span>Client Touchpoints</span><span>Team Triage Dashboard</span><span>Zoho Projects Sync</span><span>Cookie Banner Checker</span><span>SEM Landing Page Kit</span><span>Brand Asset Crawler</span><span>Launch Announcer</span><span>scan-jail</span><span>Malware Hunter</span><span>SiteWatch Cloud</span><span>GGMetric</span><span>Iron Frontier RTS</span><span>AI Made This Arcade</span></div>
     </div>
   </div>
 </section>
+
+<aside class="ctaband" aria-label="Get in touch"><div class="wrap"><p>Want tools like these for your team?<span>I build the tool when the same problem keeps coming back.</span></p><a class="btn" href="#contact" data-topic="role">Talk about a role</a></div></aside>
 
 <section class="band" id="work">
   <div class="wrap">
@@ -568,15 +618,21 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="wrap cbox">
     <div>
       <p class="lbl"><b>12</b>Contact</p><h2>Hiring for web, SEO or AI? Let's talk.</h2>
-      <p>Send the role or the problem. I'll reply with how I'd approach it and what I'd ship first.</p><div class="btns" style="margin-top:20px"><a class="btn solid" href="resume.html">View my résumé</a><a class="btn ghost" href="#products">See the products</a></div>
+      <p>Send the role or the problem through the form. I'll reply with how I'd approach it and what I'd ship first.</p><div class="btns" style="margin-top:20px"><a class="btn solid" href="resume.html">View my résumé</a><a class="btn ghost" href="#products">See the products</a></div>
     </div>
-    <div class="mail">
-      <small>Email me</small>
-      <div class="addr" id="addr">aarondboddy@gmail.com</div>
-      <button class="btn" id="copy" type="button">Copy email address</button>
-      <a href="https://github.com/aboddy-ai" style="color:var(--sun);font-weight:700">github.com/aboddy-ai ↗</a>
-      <small>Based in Spring, TX (Houston). Open to remote, hybrid or on-site.</small>
-    </div>
+    <form class="cform" id="cform" novalidate>
+      <div class="fields">
+      <div class="row"><label>Name<input name="name" autocomplete="name" maxlength="100" required></label><label>Email<input name="email" type="email" autocomplete="email" maxlength="200" required></label></div>
+      <div class="row"><label><span>Company <i>(optional)</i></span><input name="company" autocomplete="organization" maxlength="120"></label><label>What's this about<select name="topic"><option value="role">Full-time role</option><option value="contract">Contract or project work</option><option value="fix">Technical fix or audit</option><option value="other">Something else</option></select></label></div>
+      <label>Message<textarea name="message" maxlength="5000" required placeholder="The role, the site or the problem. A URL helps."></textarea></label>
+      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <div id="ts"></div>
+      <button class="btn" type="submit">Send message</button>
+      <p class="msg" id="cmsg" role="status" aria-live="polite"></p>
+      </div>
+      <div class="done" id="cdone" hidden><h3 tabindex="-1">Thanks, it's on its way.</h3><p>I read every message and usually reply within one business day.</p></div>
+      <small>Based in Spring, TX (Houston). Open to remote, hybrid or on-site. Also on <a href="https://github.com/aboddy-ai" style="color:var(--sun)">GitHub ↗</a></small>
+    </form>
   </div>
 </section>
 
@@ -608,8 +664,6 @@ svg.innerHTML=out};
 const ro=new ResizeObserver(draw);ro.observe(svg);draw();
 if(!matchMedia("(prefers-reduced-motion: reduce)").matches){setInterval(()=>{const rs=svg.children;if(!rs.length)return;for(let k=0;k<3;k++){const el=rs[Math.floor(Math.random()*rs.length)];el.classList.remove("ping");void el.getBBox();el.classList.add("ping")}},350)}
 
-const btn=document.getElementById("copy");
-btn.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("aarondboddy@gmail.com");btn.textContent="Copied"}catch(e){btn.textContent="Select the address above to copy"}setTimeout(()=>btn.textContent="Copy email address",2500)});
 }
 {
 const pal={hero:{line:"255,255,255",hot:"242,220,132",dot:"255,255,255"},night:{line:"166,227,204",hot:"242,220,132",dot:"167,205,240"}};
@@ -653,6 +707,25 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{const f=fields.find(x=>x.el
 fields.forEach(f=>io.observe(f.el));
 if(still)addEventListener("pointermove",()=>{},{passive:true});
 else{const loop=()=>{for(const f of fields)if(f.on&&f.W)draw(f);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+}
+</script>
+<script>
+{
+const f=document.getElementById("cform"),msg=document.getElementById("cmsg"),btn=f.querySelector("button[type=submit]"),t0=Date.now();let tsToken="";
+document.querySelectorAll('a[data-topic]').forEach(a=>a.addEventListener("click",()=>{f.topic.value=a.dataset.topic;setTimeout(()=>f.name.focus({preventScroll:true}),400)}));
+fetch("/api/contact-config").then(r=>r.ok?r.json():{}).then(c=>{if(!c.turnstile)return;window.onTs=()=>turnstile.render("#ts",{sitekey:c.turnstile,theme:"dark",callback:t=>tsToken=t});const sc=document.createElement("script");sc.src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onTs&render=explicit";sc.async=true;document.head.appendChild(sc)}).catch(()=>{});
+const say=(t,k)=>{msg.textContent=t;msg.className="msg "+(k||"")};
+f.addEventListener("submit",async e=>{e.preventDefault();f.querySelectorAll("[aria-invalid]").forEach(x=>x.removeAttribute("aria-invalid"));
+ const d=Object.fromEntries(new FormData(f));d.elapsed=Date.now()-t0;d.turnstile=tsToken;
+ const bad=!d.name.trim()?"name":!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email.trim())?"email":d.message.trim().length<20?"message":"";
+ if(bad){f[bad].setAttribute("aria-invalid","true");f[bad].focus();return say(bad==="name"?"Add your name.":bad==="email"?"Add an email address I can reply to.":"Tell me a little more (at least 20 characters).","err")}
+ btn.disabled=true;btn.textContent="Sending…";say("");
+ try{const r=await fetch("/api/contact",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(d)});const j=await r.json().catch(()=>({}));
+  if(r.ok&&j.ok){f.querySelector(".fields").hidden=true;const dn=document.getElementById("cdone");dn.hidden=false;dn.querySelector("h3").focus();return}
+  if(j.field&&f[j.field]){f[j.field].setAttribute("aria-invalid","true");f[j.field].focus()}
+  say(j.error||"The message didn't send. Try again in a few minutes.","err")
+ }catch(err){say("The message didn't send. Check your connection and try again.","err")}
+ btn.disabled=false;btn.textContent="Send message"});
 }
 </script>
 </body>
