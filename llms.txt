@@ -1,8 +1,15 @@
 # Aaron Boddy
 
-> Web team lead who keeps about 550 client websites online and builds the software that runs them: a company dashboard hub, a launch pipeline app, an AI media platform, uptime monitoring and AI agents (Claude, MCP, n8n). Technical SEO, GEO and AIO. Saved his company about $185K a year, raised web product profitability 40% and saves 6,000+ team hours a year. 200+ AI skills and agents, 30+ internal apps. Open to full-time and contract roles in web leadership, SEO, AI automation and internal tools or SaaS. Based in Spring, TX (Houston); remote, hybrid or on-site. U.S. Air Force veteran.
+> Technical SEO and web operations lead who finds and fixes what holds websites back (indexing, speed, redirects, hosting, security and tracking) across 460+ client sites on 3 servers he maintains. Works as the technical lead behind strategists and account managers, not in client meetings. Leads a 6-person web team. Saved his employer about $185K a year, raised web product profitability 40% and saves 6,000+ team hours a year with 200+ AI skills and tools. Open to full-time and contract work: technical SEO, web operations and technical web advisor roles, plus audits, fix passes, site rescues and migrations. Based in Spring, TX (Houston); remote, hybrid or on-site. U.S. Air Force veteran.
 
-## Products
+## Results
+
+- Found page caching silently off on 102 of 453 sites, restored it and automated the check
+- Smart home integrator: average search position 22.5 to 15.2 and CTR 0.7% to 1.0% in 90 days after a title, sitemap and robots.txt rework
+- Electrical contractor: clicks +11% and position 26.3 to 22.4 after deindexing legacy catalog pages
+- Security company: mobile PageSpeed from the 70s to 97
+
+## Tools He Built
 
 - 1FHub: company dashboard hub with a company home, a view per department and a personal "My Day", on Google sign-in (72 staff, 15 departments)
 - Pipeline: the web app leadership runs the weekly website launch meeting from
