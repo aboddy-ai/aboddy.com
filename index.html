@@ -7,7 +7,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aaron Boddy | Web, SEO and AI Product Lead (Open to New Roles)</title>
-<meta name="description" content="Aaron Boddy leads a web team that keeps about 550 sites online and builds the software that runs it: dashboards, monitoring, media platforms and AI agents. Open to web, SEO, AI and SaaS roles. Houston, TX or remote.">
+<meta name="description" content="Aaron Boddy leads a web team that keeps about 550 sites online, saved his company $185K a year and builds the software that runs it: dashboards, monitoring, media platforms and AI agents. Open to web, SEO, AI and SaaS roles. Houston, TX or remote.">
 <link rel="canonical" href="https://aboddy.com/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://aboddy.com/"><meta property="og:title" content="Aaron Boddy | Web, SEO and AI Product Lead"><meta property="og:description" content="Web team lead who keeps about 550 sites online and ships the internal software, dashboards and AI agents behind it. Open to web, SEO, AI and SaaS roles.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Aaron Boddy","url":"https://aboddy.com/","jobTitle":"Web Team Lead, SEO and AI Product Builder","address":{"@type":"PostalAddress","addressLocality":"Spring","addressRegion":"TX","addressCountry":"US"},"sameAs":["https://github.com/aboddy-ai"],"knowsAbout":["Joomla","WordPress","cPanel/WHM","Cloudflare Workers","Internal tools and SaaS","Dashboards","AI automation","Claude","Model Context Protocol","n8n","SEO","Generative engine optimization","Team leadership"],"alumniOf":{"@type":"Organization","name":"United States Air Force"}}</script>
@@ -21,7 +21,7 @@
    COLOUR warm paper, plum ink, softened tangerine, mint, butter, rose, sky and lime
    TYPE Archivo expanded black for headlines (uppercase), Hanken Grotesk for text
    LAYOUT numbered sections, label left and copy right, square edges, flat color blocks */
-:root{color-scheme:light dark;--bg:light-dark(#f6f1e8,#17101c);--ink:light-dark(#2b1631,#f4ecf3);--soft:light-dark(#5e4e63,#cbbccd);--line:light-dark(#e2d7c8,#33263a);--card:light-dark(#fffdf8,#21182a);--hero:#ef9468;--heroink:#2b1631;--mint:#a6e3cc;--sun:#f2dc84;--pink:#efadcd;--sky:#a7cdf0;--lime:#d3e69a;--plum:#2b1631;--grape:#3d2f5c}
+:root{color-scheme:light dark;--bg:light-dark(#f6f1e8,#17101c);--ink:light-dark(#2b1631,#f4ecf3);--soft:light-dark(#5e4e63,#cbbccd);--line:light-dark(#e2d7c8,#33263a);--card:light-dark(#fffdf8,#21182a);--hero:#4a36d8;--heroink:#ffffff;--mint:#a6e3cc;--sun:#f2dc84;--pink:#efadcd;--sky:#a7cdf0;--lime:#d3e69a;--plum:#2b1631;--grape:#123a46}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -71,14 +71,14 @@ nav ul li:last-child a:hover{background:var(--pink);color:var(--plum)}
 .fig{position:relative;min-height:320px;flex:1}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .cap{color:#d9ccdc;font-size:14px;margin:12px 0 0}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:2px;background:var(--plum);border:2px solid var(--plum);margin-top:clamp(32px,5vw,56px)}
-.stat{background:var(--sun);padding:18px 20px;color:var(--plum)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--plum);border:2px solid var(--plum);margin-top:clamp(32px,5vw,56px)}
+.stat{background:var(--sun);padding:18px 20px;color:var(--plum);container-type:inline-size}
 .stat:nth-child(2){background:var(--mint)}
 .stat:nth-child(3){background:var(--pink)}
 .stat:nth-child(4){background:var(--sky)}
 .stat:nth-child(5){background:#fffdf8}
 .stat:nth-child(6){background:var(--lime)}
-.stat strong{display:block;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(26px,3vw,38px);white-space:nowrap;line-height:1.05}
+.stat strong{display:block;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(24px,15cqi,46px);white-space:nowrap;line-height:1.05;margin-bottom:4px}
 .stat span{font-size:14px;font-weight:600}
 .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:36px;padding-bottom:22px;border-bottom:2px solid var(--ink)}
 .head h2{font-size:clamp(32px,4.6vw,60px)}
@@ -94,7 +94,7 @@ nav ul li:last-child a:hover{background:var(--pink);color:var(--plum)}
 .cw{background:var(--card);border-block:2px solid var(--line)}
 .cwg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--line);border-left:2px solid var(--line)}
 .cwg div{padding:20px 22px;background:var(--bg);border-right:2px solid var(--line);border-bottom:2px solid var(--line)}
-.cwg strong{display:block;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(30px,3.2vw,42px);color:#c9643a;line-height:1.05}
+.cwg strong{display:block;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(30px,3.2vw,42px);color:var(--hero);line-height:1.05}
 .cwg span{font-weight:600;font-size:15px}
 .sites{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--plum);border:2px solid var(--plum)}
 .site{display:grid;gap:6px;text-decoration:none;padding:22px;background:color-mix(in srgb,var(--c) 42%,#fffdf8);color:var(--plum)}
@@ -235,6 +235,42 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media(max-width:820px){.prods,.more-prods{grid-template-columns:minmax(0,1fr)}.ui{height:190px}}
 @media(max-width:560px){.how{grid-template-columns:minmax(0,1fr)}.ui .cols{grid-template-columns:repeat(3,minmax(0,1fr))}.ui .cols .col:nth-child(4){display:none}.prod dl div{grid-template-columns:minmax(0,1fr);gap:2px}}
 @media(prefers-reduced-motion:reduce){.otw i{animation:none}}
+
+/* indigo hero overrides */
+.hero .spec div{border-top-color:rgba(255,255,255,.55)}
+.hero .btn,.contact .btn{border-color:#fff;color:#fff}
+.hero .btn.solid,.contact .btn.solid{background:var(--sun);color:var(--plum);border-color:var(--sun)}
+.hero .btn:hover,.contact .btn:hover{background:#fff;color:var(--plum);border-color:#fff}
+.hero .me{border-color:#fff}
+.hero nav ul a:hover,.hero nav ul a:focus-visible{background:#fff;color:var(--plum)}
+.hero nav ul li:last-child a{background:var(--sun);color:var(--plum)}
+.hero .logo i{background:var(--sun);color:var(--plum)}
+.hero .otw{background:#fff;color:var(--plum)}
+.hero .btn:focus-visible{outline-color:#fff}
+.hero .chips li{color:var(--plum)}
+.contact .lbl b{color:#c9c1ff}
+/* real screenshots */
+.shot{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:left top;border:2px solid var(--plum);border-bottom:0;box-shadow:8px 8px 0 rgba(43,22,49,.14);background:#fff}
+.prod .screen.real{padding:22px 22px 0}
+.devbadge{position:absolute;top:14px;right:14px;background:var(--plum);color:var(--sun);font:800 11px Archivo,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px}
+.prod .screen{position:relative}
+.cap2{font-size:13px;color:var(--soft);margin:-4px 0 0}
+.applist{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.applist span{font:800 12px Archivo,sans-serif;font-stretch:110%;letter-spacing:.05em;text-transform:uppercase;padding:6px 10px;background:var(--card);border:2px solid var(--line)}
+.applist span:nth-child(5n+1){background:var(--mint);border-color:var(--mint)}.applist span:nth-child(5n+2){background:var(--sun);border-color:var(--sun)}.applist span:nth-child(5n+3){background:var(--pink);border-color:var(--pink)}.applist span:nth-child(5n+4){background:var(--sky);border-color:var(--sky)}.applist span:nth-child(5n){background:var(--lime);border-color:var(--lime)}
+.applist span{color:var(--plum)}
+.allapps{margin-top:36px;padding:26px;border:2px solid var(--plum);background:var(--card)}
+.allapps h3{font-size:20px;margin-bottom:6px}
+.allapps p{margin:0 0 16px;color:var(--soft)}
+.roster{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:2px;background:var(--plum);border:2px solid var(--plum);margin-top:36px}
+.roster div{background:var(--card);padding:22px}
+.roster h3{font-size:16px;margin-bottom:6px;display:flex;flex-direction:column-reverse;gap:6px}
+.roster h3 i{font-style:normal;color:var(--hero);font-size:11px;letter-spacing:.08em}
+.roster p{margin:0 0 10px;font-size:14.5px;color:var(--soft)}
+.roster ul{margin:0;padding-left:18px;font-size:15px}
+.roster li{margin:3px 0}
+.side-wrap{margin-top:48px}
+@media(max-width:820px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -282,11 +318,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     </div>
 
     <div class="stats">
-      <div class="stat"><strong>$34K/yr</strong><span>in software subscriptions replaced by tools I built</span></div>
-      <div class="stat"><strong>~2,700 hrs</strong><span>of team time saved per year at current pace (projected)</span></div>
-      <div class="stat"><strong>~550</strong><span>client websites kept online by a team I lead</span></div>
-      <div class="stat"><strong>17+</strong><span>reusable Claude skills in daily use</span></div>
-      <div class="stat"><strong>7</strong><span>internal web apps designed, built and shipped to real users</span></div>
+      <div class="stat"><strong>$185K/yr</strong><span>saved by cutting SaaS costs, white-label spend and wasted hours</span></div>
+      <div class="stat"><strong>6,000+ hrs</strong><span>of team time saved per year through automation</span></div>
+      <div class="stat"><strong>+40%</strong><span>profitability on the web products I manage</span></div>
+      <div class="stat"><strong>200+</strong><span>reusable Claude skills and AI agents built</span></div>
+      <div class="stat"><strong>30+</strong><span>internal web apps designed, built and shipped</span></div>
       <div class="stat"><strong>860+</strong><span>documented fixes and runbooks in a searchable knowledge base</span></div>
     </div>
   </div>
@@ -296,77 +332,66 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="wrap">
     <div class="head">
       <div><p class="lbl"><b>01</b>Products</p><h2>Software I've designed and shipped</h2></div>
-      <p>Internal products used every day by a 70-person marketing agency. I scoped each one, designed it, built it on Cloudflare and AI tooling, and shipped updates in small weekly releases. Screens below are illustrations, not client data.</p>
+      <p>Products used every day by a 70-person marketing agency, plus my own side projects. I scoped each one, designed it, built it and shipped updates in small weekly releases. Screenshots are live, with client details swapped out.</p>
     </div>
     <div class="prods">
       <article class="prod" style="--c:var(--sky)">
-        <div class="screen" aria-hidden="true"><div class="ui"><div class="rail"><b></b><i class="on"></i><i></i><i></i><i></i><i></i></div><div class="pane">
-          <span class="t">Good morning · Company home</span>
-          <div class="row"><div class="tile">Active clients<b>214</b></div><div class="tile">Sites online<b>486</b></div><div class="tile">Launched<b>9</b></div></div>
-          <div class="ringz"><svg viewBox="0 0 42 42"><circle cx="21" cy="21" r="16" fill="none" stroke="#f0e8dc" stroke-width="6"/><circle cx="21" cy="21" r="16" fill="none" stroke="#9fcf3a" stroke-width="6" stroke-dasharray="95.5 100.5"/></svg><span>95% online</span><svg viewBox="0 0 42 42"><circle cx="21" cy="21" r="16" fill="none" stroke="#f0e8dc" stroke-width="6"/><circle cx="21" cy="21" r="16" fill="none" stroke="#e0a320" stroke-width="6" stroke-dasharray="44.2 100.5"/></svg><span>44% up to date</span></div>
-          <div class="chipz"><span class="g">2 launching</span><span class="r">2 past due</span><span class="w">7 quiet builds</span><span>6 onboarding</span></div>
-        </div></div></div>
-        <div class="body"><h3>1FHub: Company Dashboard Hub</h3><p class="one">One sign-in where every person, team and leader sees the numbers that matter to them.</p>
+        <div class="screen real"><img class="shot" src="assets/shots/1fhub-home.webp" alt="1FHub company home dashboard with client, uptime, launch and team stats and a pipeline summary" loading="lazy" decoding="async" width="1125" height="703"></div>
+        <div class="body"><h3>1FHub: Company Dashboard Hub</h3><p class="one">One sign-in where every person, team and leader sees the numbers that matter to them.</p><p class="cap2">Live screenshot. Client names replaced.</p>
           <dl><div><dt>Problem</dt><dd>Every team pulled data from Zoho, Slack and spreadsheets on its own and reported it differently.</dd></div>
           <div><dt>Built</dt><dd>A company home, a view per department and a personal "My Day", with Google sign-in, roles from the org chart, shareable widgets and tap-any-number drill-downs. Data flows in on schedules from Zoho, Slack, uptime monitoring and project tools.</dd></div>
           <div><dt>Result</dt><dd><b>72 staff and 15 departments</b> on one platform, with a written guide so any team lead can set up their own view.</dd></div></dl>
-          <div class="tags"><span>Cloudflare Workers</span><span>D1 SQL</span><span>Google SSO</span><span>n8n</span><span>UX system</span></div></div>
+          <div class="tags"><span>Cloudflare Workers</span><span>D1 SQL</span><span>Google SSO</span><span>n8n</span><span>Design system</span></div></div>
       </article>
       <article class="prod" style="--c:var(--mint)">
-        <div class="screen" aria-hidden="true"><div class="ui"><div class="rail"><b></b><i></i><i class="on"></i><i></i><i></i></div><div class="pane">
-          <span class="t">Pipeline · Website launches</span>
-          <div class="cols">
-            <div class="col"><span>Past due</span><div class="card2">Acme AV<u style="--w:80%"></u><div class="dots"><em class="on"></em><em></em><em></em></div></div></div>
-            <div class="col"><span>This month</span><div class="card2">Northside<u style="--w:90%"></u><div class="dots"><em class="on"></em><em class="on"></em><em></em></div></div><div class="card2">Harbor Tech<u style="--w:70%"></u><div class="dots"><em></em><em></em><em></em></div></div></div>
-            <div class="col"><span>Next month</span><div class="card2">Summit<u style="--w:55%"></u><div class="dots"><em></em><em></em><em></em></div></div><div class="card2">Lakeview<u style="--w:40%"></u><div class="dots"><em></em><em></em><em></em></div></div></div>
-            <div class="col"><span>Later</span><div class="card2">Ridge Co<u style="--w:20%"></u><div class="dots"><em></em><em></em><em></em></div></div></div>
-          </div>
-        </div></div></div>
-        <div class="body"><h3>Pipeline: Weekly Launch Meeting App</h3><p class="one">The page leadership runs the weekly production meeting from.</p>
+        <div class="screen real"><img class="shot" src="assets/shots/pipeline.webp" alt="Pipeline launch board with website builds grouped by launch month" loading="lazy" decoding="async" width="1125" height="703"></div>
+        <div class="body"><h3>Pipeline: Weekly Launch Meeting App</h3><p class="one">The page leadership runs the weekly production meeting from.</p><p class="cap2">Live screenshot. Client names and notes replaced.</p>
           <dl><div><dt>Problem</dt><dd>Launch dates, stalled clients and meeting notes lived in a hand-kept dashboard and long Slack recaps.</dd></div>
           <div><dt>Built</dt><dd>A launch board by month and by product, onboarding and stalled lists, per-client notes and a one-click Slack recap. A site counts as live when uptime monitoring, the project system or a Slack announcement says so.</dd></div>
           <div><dt>Result</dt><dd><b>Replaced a manual dashboard</b>, posts each launch to the team automatically, and flags builds that have gone quiet for 7+ days.</dd></div></dl>
           <div class="tags"><span>Cloudflare Workers</span><span>Zoho APIs</span><span>Slack</span><span>n8n</span></div></div>
       </article>
       <article class="prod" style="--c:var(--sun)">
-        <div class="screen" aria-hidden="true"><div class="ui"><div class="rail"><b></b><i></i><i></i><i class="on"></i><i></i></div><div class="pane">
-          <div class="search">Search "living room projector, evening"</div>
-          <div class="imgs">
-            <div style="background:linear-gradient(135deg,#a7cdf0,#3d2f5c)"><span>theater</span></div>
-            <div style="background:linear-gradient(135deg,#f2dc84,#ef9468)"><span>outdoor</span></div>
-            <div style="background:linear-gradient(135deg,#a6e3cc,#2b1631)"><span>lighting</span></div>
-            <div style="background:linear-gradient(135deg,#efadcd,#5e4e63)"><span>shades</span></div>
-            <div style="background:linear-gradient(135deg,#d3e69a,#3d2f5c)"><span>audio</span></div>
-            <div style="background:linear-gradient(135deg,#ef9468,#2b1631)"><span>kitchen</span></div>
-            <div style="background:linear-gradient(135deg,#a7cdf0,#d3e69a)"><span>office</span></div>
-            <div style="background:linear-gradient(135deg,#f2dc84,#5e4e63)"><span>security</span></div>
-          </div>
-          <div class="chipz"><span class="g">AI tagged</span><span>alt text ready</span><span>client board</span></div>
-        </div></div></div>
-        <div class="body"><h3>Media Library: AI Asset Platform</h3><p class="one">Brand, stock and client imagery, searchable by what's in the picture.</p>
+        <div class="screen real"><img class="shot" src="assets/shots/media-library.webp" alt="Media Library search results for a home theater query with AI-tagged images" loading="lazy" decoding="async" width="1125" height="703"></div>
+        <div class="body"><h3>Media Library: AI Asset Platform</h3><p class="one">Brand, stock and client imagery, searchable by what is in the picture.</p><p class="cap2">Live screenshot. Stock, AI-generated and manufacturer images only.</p>
           <dl><div><dt>Problem</dt><dd>A $28,000-a-year asset platform that designers found slow and that knew nothing about the content of each image.</dd></div>
-          <div><dt>Built</dt><dd>AI tagging and alt text, plain-language search, automatic file naming, client review boards, video previews, an in-browser image editor and a Claude connector so AI tools can pull approved images.</dd></div>
+          <div><dt>Built</dt><dd>AI tagging and alt text across <b>41,000+ images</b>, search by meaning, automatic file naming, client review boards, video previews, an in-browser image editor and a Claude connector so AI tools can pull approved images.</dd></div>
           <div><dt>Result</dt><dd><b>About $720 a year to run</b>, roughly 97% less than the platform it replaced.</dd></div></dl>
-          <div class="tags"><span>Cloudflare Workers</span><span>Google Drive</span><span>AI vision</span><span>MCP</span></div></div>
+          <div class="tags"><span>Cloudflare Workers</span><span>Vectorize</span><span>AI vision</span><span>MCP</span></div></div>
       </article>
       <article class="prod" style="--c:var(--pink)">
-        <div class="screen" aria-hidden="true"><div class="ui"><div class="rail"><b></b><i></i><i></i><i></i><i class="on"></i></div><div class="pane">
-          <span class="t">SiteWatch · 462 sites · checked hourly</span>
-          <div class="up"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="y"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="d"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="y"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="y"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="alert">SSL renewed automatically · 2 certificates</div>
-          <div class="alert" style="--c2:#e06b6b">1 site down · team alerted in Slack</div>
+        <div class="screen real"><img class="shot" src="assets/shots/fleet.webp" alt="Fleet updates and SiteWatch uptime cards showing sites behind on updates and uptime counts" loading="lazy" decoding="async" width="1125" height="703"></div>
+        <div class="body"><h3>SiteWatch and Fleet Updater</h3><p class="one">Every client homepage, certificate, DNS record and CMS update, watched around the clock.</p><p class="cap2">SiteWatch and Fleet Updater data as the team sees it. Domains replaced.</p>
+          <dl><div><dt>Problem</dt><dd>A $6,000-a-year monitoring service that missed SSL and DNS problems and could not speak to clients in our brand.</dd></div>
+          <div><dt>Built</dt><dd>Hourly checks, 10-minute rechecks while a site is down, automatic SSL fixes, DNS-change and broken-page alerts, a daily Slack summary and branded client emails, plus an updater that tracks core and extension updates across the fleet.</dd></div>
+          <div><dt>Result</dt><dd><b>About $60 a year to run</b> across 18+ releases, watching 460+ sites, with a white-label version built to sell.</dd></div></dl>
+          <div class="tags"><span>Cloudflare Workers</span><span>Cron</span><span>Slack</span><span>PHP</span></div></div>
+      </article>
+      <article class="prod" style="--c:var(--lime)">
+        <div class="screen real"><img class="shot" src="assets/shots/ggmetric.webp" alt="GGMetric home page showing holiday sales across five game stores" loading="lazy" decoding="async" width="1125" height="703"></div>
+        <div class="body"><h3>GGMetric: Video Game Scoreboard (Side Project)</h3><p class="one">A game rating site that grades launches and calls flops before you buy.</p><p class="cap2">My own site, built and run on the side.</p>
+          <dl><div><dt>Problem</dt><dd>Game scores are scattered across stores and review sites, and none of them warn you when a launch is likely to flop.</dd></div>
+          <div><dt>Built</dt><dd>A full site with grades, a flop-risk score, a release calendar, store-sale trackers and a studio database. A crew of AI agents writes sourced articles, researches studios, runs the site health check and manages the @GGMetric account on X.</dd></div>
+          <div><dt>Result</dt><dd><b>Runs mostly on autopilot</b>, with me as editor: a working example of the agent systems I build for businesses.</dd></div></dl>
+          <div class="tags"><span>JavaScript</span><span>Neon Postgres</span><span>AI agents</span><span>SEO</span></div></div>
+      </article>
+      <article class="prod" style="--c:var(--hero)">
+        <div class="screen real"><span class="devbadge">In development</span><div class="ui" aria-hidden="true" style="height:auto;min-height:220px"><div class="rail"><b></b><i class="on"></i><i></i><i></i></div><div class="pane">
+          <span class="t">Smart Layouts · Choose a section</span>
+          <div class="imgs"><div style="background:linear-gradient(135deg,#a7cdf0,#4a36d8)"><span>hero</span></div><div style="background:linear-gradient(135deg,#a6e3cc,#123a46)"><span>services</span></div><div style="background:linear-gradient(135deg,#f2dc84,#ef9468)"><span>gallery</span></div><div style="background:linear-gradient(135deg,#efadcd,#4a36d8)"><span>reviews</span></div><div style="background:linear-gradient(135deg,#d3e69a,#123a46)"><span>brands</span></div><div style="background:linear-gradient(135deg,#a7cdf0,#efadcd)"><span>FAQ</span></div><div style="background:linear-gradient(135deg,#f2dc84,#a6e3cc)"><span>contact</span></div><div style="background:linear-gradient(135deg,#4a36d8,#efadcd)"><span>CTA</span></div></div>
+          <div class="chipz"><span class="g">On brand</span><span>Mobile ready</span><span>SEO built in</span></div>
         </div></div></div>
-        <div class="body"><h3>SiteWatch: Uptime and Fleet Monitoring</h3><p class="one">Watches every client homepage, certificate and DNS record, every hour.</p>
-          <dl><div><dt>Problem</dt><dd>A $6,000-a-year monitoring service that missed SSL and DNS problems and couldn't speak to clients in our brand.</dd></div>
-          <div><dt>Built</dt><dd>Hourly checks, automatic SSL fixes, DNS-change alerts, Slack alerts and branded client emails, plus a companion updater that tracks core and plugin updates across the fleet.</dd></div>
-          <div><dt>Result</dt><dd><b>About $60 a year to run</b> across 18 releases, with a white-label version built to sell.</dd></div></dl>
-          <div class="tags"><span>Cloudflare Workers</span><span>Cron</span><span>Slack</span><span>Email</span></div></div>
+        <div class="body"><h3>Smart Layouts: Page Layout Product (Rebuild)</h3><p class="one">An add-on product that gives client sites ready-made, on-brand page layouts.</p><p class="cap2">Illustration. In development, not yet in production.</p>
+          <dl><div><dt>Problem</dt><dd>The original product had aged and its demo site went unused.</dd></div>
+          <div><dt>Building</dt><dd>A full rebuild of the layout library, the way clients choose sections, and how layouts drop into client sites with brand colors, mobile behavior and SEO structure already set.</dd></div>
+          <div><dt>Status</dt><dd><b>In active development</b>, built on the same design system and screenshot QC as everything else here.</dd></div></dl>
+          <div class="tags"><span>YOOtheme</span><span>Joomla</span><span>Design system</span><span>Product</span></div></div>
       </article>
     </div>
-    <div class="more-prods">
-      <div style="--c:var(--lime)"><b>Server Gate</b><span>Restricted server access and one-hour admin logins so teammates and AI agents can work in client sites without ever handling a password.</span></div>
-      <div style="--c:var(--hero)"><b>Company Wrapped</b><span>A Spotify Wrapped-style year in review for the whole company, each team and each person, built from real work data.</span></div>
-      <div style="--c:var(--sky)"><b>AI Site Check</b><span>A public site audit that checks how ready a business is to be found and cited by Google and AI assistants.</span></div>
+    <div class="allapps">
+      <h3>30+ Apps and Tools Shipped</h3>
+      <p>A selection of the internal apps, tools and side projects I've built since moving the team onto AI-assisted development.</p>
+      <div class="applist"><span>1FHub</span><span>Pipeline</span><span>Media Library</span><span>SiteWatch</span><span>Fleet Updater</span><span>Smart Layouts (in dev)</span><span>Server Gate</span><span>Session Bridge</span><span>AI Site Check</span><span>Website Checkup</span><span>Company Wrapped</span><span>Web Team Wrapped</span><span>Review Widget v2</span><span>SEO Report Portal</span><span>Page Image Builder</span><span>QC Grader</span><span>SOP Library</span><span>Client Touchpoints</span><span>Team Triage Dashboard</span><span>Zoho Projects Sync</span><span>Cookie Banner Checker</span><span>SEM Landing Page Kit</span><span>Brand Asset Crawler</span><span>Launch Announcer</span><span>scan-jail</span><span>Malware Hunter</span><span>SiteWatch Cloud</span><span>GGMetric</span><span>Iron Frontier RTS</span><span>AI Made This Arcade</span></div>
     </div>
   </div>
 </section>
@@ -374,10 +399,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="band" id="work">
   <div class="wrap">
     <div class="head">
-      <div><p class="lbl"><b>02</b>AI and automation</p><h2>Agents and automations in daily use</h2></div>
-      <p>Working tools at an agency with about 500 clients, not demos. Most were built in my first 14 weeks of serious AI work; yearly figures project that pace to a full year.</p>
+      <div><p class="lbl"><b>02</b>AI and automation</p><h2>200+ skills, agents and automations</h2></div>
+      <p>Working tools at an agency with about 500 clients, not demos. Highlights first, then the roster by area. Every agent works inside guardrails: no passwords, temporary access, and a person approving anything that can't be undone.</p>
     </div>
     <div class="grid" id="projects"></div>
+    <div class="roster">
+      <div><h3>Client Site Work <i>Skills</i></h3><p>Repeatable runs that do a designer's or admin's checklist end to end.</p><ul><li>Post-launch QC and fix pass</li><li>Site cleanup and media rename</li><li>AI search readiness (GEO and AIO)</li><li>SEO page creation from a brief</li><li>Social share cards</li><li>Favicon check and build</li><li>Cookie opt-out banner</li><li>SMS 10DLC compliance</li><li>Domain change impact map</li><li>Platform and service fit check</li></ul></div>
+      <div><h3>Team and Operations <i>Agents</i></h3><p>Agents that keep requests from slipping and the team focused.</p><ul><li>Email request intake agent</li><li>Slack request bot with diagnosis plans</li><li>Personal triage for each teammate</li><li>Team Slack triage and check-ins</li><li>SOP writer with annotated screenshots</li><li>Client Drive filing</li><li>Form notification relay upgrades</li><li>Blog notification cleanup</li></ul></div>
+      <div><h3>Servers and Security <i>Automations</i></h3><p>Scheduled jobs that protect hundreds of sites without waiting on a person.</p><ul><li>Scanner auto-ban that spares Google and SEO tools</li><li>Scheduled malware hunting</li><li>Runaway process control</li><li>Hourly SSL fixes</li><li>Daily server status review</li><li>Fleet-wide update and lockdown sweeps</li><li>AI admin access with one-hour logins</li></ul></div>
+      <div><h3>Data and Reporting <i>Pipelines</i></h3><p>Feeds that put live numbers where people already look.</p><ul><li>Zoho Projects to dashboard sync</li><li>Pipeline launch signals from three systems</li><li>Website launch announcements in Slack</li><li>Uptime and update feeds for 1FHub</li><li>Year-in-review data pulls</li><li>Page QC grader that posts to Slack</li></ul></div>
+      <div><h3>Publishing and Social <i>Agents</i></h3><p>The crew behind GGMetric, my side project.</p><ul><li>Article desk that writes sourced posts</li><li>Studio and people research</li><li>X account manager: posts, replies, follow-ups</li><li>Weekly site health review</li><li>Corrections log and editor requests</li></ul></div>
+    </div>
   </div>
 </section>
 
@@ -388,10 +420,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <p>I'm applying for full-time and long-term contract roles. These are the seats I've already been doing the work of, and what a team gets on day one.</p>
     </div>
     <div class="roles">
-      <div class="role"><span class="fit">Leadership</span><h3>Web Team Lead or Web Operations Manager</h3><ul><li>Run a team of designers and admins with clear intake, scorecards and SOPs</li><li>Own hosting, security, updates and uptime for hundreds of sites</li><li>Turn recurring fires into checklists and automations</li></ul><p class="proof">Today: lead 6 people and about 550 sites, with a weekly scorecard and a written playbook for every repeat task.</p></div>
-      <div class="role"><span class="fit">Search</span><h3>Technical SEO, GEO and AIO Lead</h3><ul><li>Technical audits that end in shipped fixes, not just reports</li><li>Schema, entity data and AI crawler access so brands get cited in AI answers</li><li>GA4 and GTM tracking people can trust</li></ul><p class="proof">Today: 100+ SEO pages and 50+ technical passes delivered; Bruce Clay-trained.</p></div>
-      <div class="role"><span class="fit">AI</span><h3>AI Automation Engineer or Solutions Lead</h3><ul><li>Find the work AI can safely take over, then build it</li><li>Claude skills, agents and MCP servers wired into the tools a team already uses</li><li>Guardrails: no passwords to AI, approvals for anything that can't be undone</li></ul><p class="proof">Today: 17+ AI skills and agents in daily use, about 2,700 team hours a year saved.</p></div>
-      <div class="role"><span class="fit">Product</span><h3>Internal Tools or SaaS Product Builder</h3><ul><li>Take a messy process from interview to shipped app</li><li>Dashboards, admin tools and data pipelines on Cloudflare, SQL and APIs</li><li>Design systems and screenshot QC at every screen size</li></ul><p class="proof">Today: 7 internal apps shipped, replacing $34,000 a year in software.</p></div>
+      <div class="role"><span class="fit">Leadership</span><h3>Web Team Lead or Web Operations Manager</h3><ul><li>Run a team of designers and admins with clear intake, scorecards and SOPs</li><li>Own hosting, security, updates and uptime for hundreds of sites</li><li>Turn recurring fires into checklists and automations</li></ul><p class="proof">Today: lead 6 people and about 550 sites, and raised web product profitability 40%.</p></div>
+      <div class="role"><span class="fit">Search</span><h3>Technical SEO, GEO and AIO Lead</h3><ul><li>Technical audits that end in shipped fixes, not just reports</li><li>Schema, entity data and AI crawler access so brands get cited in AI answers</li><li>GA4 and GTM tracking people can trust</li></ul><p class="proof">Today: 130+ SEO pages and 60+ technical passes delivered; Bruce Clay-trained.</p></div>
+      <div class="role"><span class="fit">AI</span><h3>AI Automation Engineer or Solutions Lead</h3><ul><li>Find the work AI can safely take over, then build it</li><li>Claude skills, agents and MCP servers wired into the tools a team already uses</li><li>Guardrails: no passwords to AI, approvals for anything that can't be undone</li></ul><p class="proof">Today: 200+ AI skills, agents and automations built, 6,000+ team hours a year saved.</p></div>
+      <div class="role"><span class="fit">Product</span><h3>Internal Tools or SaaS Product Builder</h3><ul><li>Take a messy process from interview to shipped app</li><li>Dashboards, admin tools and data pipelines on Cloudflare, SQL and APIs</li><li>Design systems and screenshot QC at every screen size</li></ul><p class="proof">Today: 30+ internal apps shipped, part of $185K a year in savings.</p></div>
     </div>
     <p class="also">Also open to contract and white-label projects for agencies. <a href="#contact">Tell me what you need →</a></p>
   </div>
@@ -417,15 +449,19 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="wrap">
     <div class="head">
       <div><p class="lbl"><b>05</b>Client work</p><h2>Client work by the numbers</h2></div>
-      <p>Work I've delivered or led across hundreds of client sites for home technology and AV companies.</p>
+      <p>Work I've delivered or led across hundreds of client sites for home technology and AV companies, counted from my project log.</p>
     </div>
     <div class="cwg">
-      <div><strong>100+</strong><span>SEO pages built or optimized</span></div>
-      <div><strong>50+</strong><span>technical SEO passes: sitemaps, robots, schema, 404s, llms.txt, Markdown for AI</span></div>
-      <div><strong>50+</strong><span>mobile PageSpeed and Core Web Vitals fixes</span></div>
+      <div><strong>130+</strong><span>SEO pages built, rewritten or optimized</span></div>
+      <div><strong>70+</strong><span>client sites cleaned up, media renamed and mapped</span></div>
+      <div><strong>60+</strong><span>technical SEO passes: sitemaps, robots, schema, 404s, llms.txt</span></div>
+      <div><strong>55+</strong><span>mobile PageSpeed and Core Web Vitals fixes</span></div>
       <div><strong>50+</strong><span>sites given branded social share cards</span></div>
-      <div><strong>30+</strong><span>post-launch QC and fix passes</span></div>
+      <div><strong>15+</strong><span>internal linking passes across client sites</span></div>
+      <div><strong>35+</strong><span>post-launch QC and fix passes</span></div>
       <div><strong>30+</strong><span>compliance jobs: SMS consent, privacy banners, GA4 events</span></div>
+      <div><strong>25+</strong><span>security incidents contained and cleaned up</span></div>
+      <div><strong>15+</strong><span>GA4 and GTM installs and key-event setups</span></div>
       <div><strong>15+</strong><span>full site builds and rebuilds</span></div>
       <div><strong>10+</strong><span>domain migrations with full 301 redirect maps</span></div>
     </div>
@@ -456,6 +492,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <p>Plain-English guides on security, AI and websites, plus write-ups of real projects.</p>
     </div>
     <div class="posts">
+      <a class="post" href="blog/case-study-company-dashboard-hub.html" style="--c:#a7cdf0"><span class="pt">Case study · 4 min</span><h3>Case Study: One Dashboard Hub for a 70-Person Agency</h3><p>Every team pulled its own numbers and reported them differently. Here&#x27;s how one sign-in now gives the company, each department and each person the view they need.</p><span class="more">Read it →</span></a>
+      <a class="post" href="blog/case-study-weekly-launch-meeting-app.html" style="--c:#a6e3cc"><span class="pt">Case study · 3 min</span><h3>Case Study: Running the Weekly Launch Meeting From One Page</h3><p>Launch dates lived in a hand-kept dashboard and long Slack recaps. A small web app now shows every website build by launch month and knows when a site actually went live.</p><span class="more">Read it →</span></a>
+      <a class="post" href="blog/case-study-scanner-auto-ban.html" style="--c:#efadcd"><span class="pt">Case study · 3 min</span><h3>Case Study: Auto-Banning Vulnerability Scanners Without Blocking Google</h3><p>Automated scanners were slowing a shared server that hosts hundreds of sites. Here&#x27;s how they get timed out automatically, while search engines, AI crawlers and SEO tools stay welcome.</p><span class="more">Read it →</span></a>
+      <a class="post" href="blog/what-goes-on-a-company-dashboard.html" style="--c:#f2dc84"><span class="pt">Guide · 4 min</span><h3>What Goes on a Company Dashboard (and What Most Leave Off)</h3><p>A useful company dashboard answers the questions leaders ask every week. Here&#x27;s what to put on it, how to lay it out, and the numbers most small companies are missing.</p><span class="more">Read it →</span></a>
+      <a class="post" href="blog/turn-a-repeat-task-into-an-ai-skill.html" style="--c:#d3e69a"><span class="pt">Guide · 4 min</span><h3>How to Turn a Repeat Task Into an AI Skill Your Team Can Run</h3><p>After building 200+ Claude skills and agents for a web team, here&#x27;s the pattern that works: pick the right task, write it like an SOP, add guardrails, and test it on real work.</p><span class="more">Read it →</span></a>
       <a class="post" href="blog/why-you-will-fail-10dlc-the-first-try.html" style="--c:#22c55e"><span class="pt">Guide · 5 min</span><h3>Why You Will Fail 10DLC the First Try</h3><p>Most texting registrations get rejected the first time, and it&#x27;s usually the website, not the paperwork. Here&#x27;s what reviewers catch and how to pass.</p><span class="more">Read it →</span></a>
       <a class="post" href="blog/php-november-2026-security-release.html" style="--c:#4db8ff"><span class="pt">Security · 3 min</span><h3>PHP&#x27;s November Security Release: What Site Owners Should Do This Week</h3><p>Seven critical flaws, all fixed by one update. Here&#x27;s who is actually exposed, what to check, and what to ask your host.</p><span class="more">Read it →</span></a>
       <a class="post" href="blog/case-study-joomla-jce-server-hack.html" style="--c:#ff4fa3"><span class="pt">Case study · 3 min</span><h3>Case Study: Cleaning Up a Server-Wide Joomla Hack</h3><p>One editor plugin flaw let attackers upload backdoors to client sites. Three server settings let it spread. Here&#x27;s how it was contained and what changed after.</p><span class="more">Read it →</span></a>
@@ -477,7 +518,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <div>
       <p class="lbl"><b>08</b>Experience</p><h2>Where I've worked</h2>
       <ul class="jobs">
-        <li><h3>Web Team Lead, One Firefly</h3><p class="when">Houston, TX · current</p><p>Lead the web team for a digital marketing agency serving about 500 home technology and AV companies.</p><ul><li>Manage 6 designers and admins and about 550 client sites across Joomla and WordPress</li><li>Own the hosting servers, security, updates and uptime</li><li>Designed and shipped the company dashboard hub, launch pipeline app, media platform and monitoring</li><li>Built the AI skills, agents and knowledge base the team works from</li></ul></li>
+        <li><h3>Web Team Lead, One Firefly</h3><p class="when">Houston, TX · current</p><p>Lead the web team for a digital marketing agency serving about 500 home technology and AV companies.</p><ul><li>Manage 6 designers and admins and about 550 client sites across Joomla and WordPress</li><li>Own the hosting servers, security, updates and uptime</li><li>Saved about $185K a year and raised web product profitability 40% by replacing SaaS tools, cutting white-label costs and automating team work</li><li>Designed and shipped 30+ internal apps, including the company dashboard hub, launch pipeline app, media platform and monitoring</li><li>Built 200+ AI skills, agents and automations and the 860+ entry knowledge base the team works from</li></ul></li>
         <li><h3>Web Lead, International Sites</h3><p class="when">Before One Firefly</p><p>Ran a company's websites across 13 countries, led a small design and tech team and managed outside vendors.</p></li>
         <li><h3>Web Advisor, Tier 3, HostGator</h3><p class="when">Houston, TX · 2016 – 2019</p><p>Senior escalation support for cPanel, WHM, email and site errors. Wrote the internal troubleshooting guides.</p></li>
         <li><h3>U.S. Air Force</h3><p class="when">2006 – 2012</p><p>Aircrew Life Support, Senior Airman. Held a Secret clearance.</p></li>
@@ -521,7 +562,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 {
 const P=[
  {t:"AI Site Admin Access",d:"Restricted server tooling plus an MCP server that signs an AI agent into client Joomla admin panels with one-hour passwords it never sees, then locks access again. Shipped as a kit with an SOP.",g:["MCP","Node.js","Security"],c:"#ff4fa3"},
- {t:"17+ Claude Skills",d:"Repeatable runs that replace hours of manual work: post-launch QC, media cleanup, AI-search audits, cookie banners, SMS compliance checks and SOP writing. One of them cleaned up 63 client sites in six days.",g:["Claude","Skills","Joomla"],c:"#4db8ff"},
+ {t:"200+ Claude Skills and Agents",d:"Repeatable runs that replace hours of manual work: post-launch QC, media cleanup, AI-search audits, cookie banners, SMS compliance checks and SOP writing. One of them cleaned up 63 client sites in six days.",g:["Claude","Skills","Joomla"],c:"#4db8ff"},
  {t:"Fix Knowledge Base",d:"860+ solved issues and runbooks, each with cause, fix, verification and tags, so most fixes start from a known answer. Seven overdue requests budgeted at 3.5 hours were diagnosed in about 28 minutes.",g:["Claude","Documentation"],c:"#ff6a2b"},
  {t:"Request Intake Agents",d:"One agent reads the shared inbox twice a day and files one task per client request without duplicates. A Slack bot does the same in client channels and replies with a diagnosis plan.",g:["Claude","n8n","Zoho Projects"],c:"#2ee6a6"},
  {t:"Exploit Cleanup",d:"After a critical editor exploit hit client sites, locked down the server settings that let it spread and deployed a script that hunts and removes the malware on a schedule.",g:["Bash","cPanel/WHM","Security"],c:"#ffe14d"},
@@ -550,7 +591,7 @@ const btn=document.getElementById("copy");
 btn.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("aarondboddy@gmail.com");btn.textContent="Copied"}catch(e){btn.textContent="Select the address above to copy"}setTimeout(()=>btn.textContent="Copy email address",2500)});
 }
 {
-const pal={hero:{line:"43,22,49",hot:"255,253,248",dot:"43,22,49"},night:{line:"166,227,204",hot:"242,220,132",dot:"167,205,240"}};
+const pal={hero:{line:"255,255,255",hot:"242,220,132",dot:"255,255,255"},night:{line:"166,227,204",hot:"242,220,132",dot:"167,205,240"}};
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 let mx=-9999,my=-9999;
 addEventListener("pointermove",e=>{mx=e.clientX;my=e.clientY},{passive:true});

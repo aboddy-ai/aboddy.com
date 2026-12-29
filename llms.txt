@@ -1,6 +1,6 @@
 # Aaron Boddy
 
-> Web team lead who keeps about 550 client websites online and builds the software that runs them: a company dashboard hub, a launch pipeline app, an AI media platform, uptime monitoring and AI agents (Claude, MCP, n8n). Technical SEO, GEO and AIO. Open to full-time and contract roles in web leadership, SEO, AI automation and internal tools or SaaS. Based in Spring, TX (Houston); remote, hybrid or on-site. U.S. Air Force veteran.
+> Web team lead who keeps about 550 client websites online and builds the software that runs them: a company dashboard hub, a launch pipeline app, an AI media platform, uptime monitoring and AI agents (Claude, MCP, n8n). Technical SEO, GEO and AIO. Saved his company about $185K a year, raised web product profitability 40% and saves 6,000+ team hours a year. 200+ AI skills and agents, 30+ internal apps. Open to full-time and contract roles in web leadership, SEO, AI automation and internal tools or SaaS. Based in Spring, TX (Houston); remote, hybrid or on-site. U.S. Air Force veteran.
 
 ## Products
 
@@ -22,6 +22,11 @@
 - [Résumé](https://aboddy.com/resume.html)
 
 ## Articles
+- [Case Study: One Dashboard Hub for a 70-Person Agency](https://aboddy.com/blog/case-study-company-dashboard-hub.html): Every team pulled its own numbers and reported them differently. Here's how one sign-in now gives the company, each department and each person the view they need.
+- [Case Study: Running the Weekly Launch Meeting From One Page](https://aboddy.com/blog/case-study-weekly-launch-meeting-app.html): Launch dates lived in a hand-kept dashboard and long Slack recaps. A small web app now shows every website build by launch month and knows when a site actually went live.
+- [Case Study: Auto-Banning Vulnerability Scanners Without Blocking Google](https://aboddy.com/blog/case-study-scanner-auto-ban.html): Automated scanners were slowing a shared server that hosts hundreds of sites. Here's how they get timed out automatically, while search engines, AI crawlers and SEO tools stay welcome.
+- [What Goes on a Company Dashboard (and What Most Leave Off)](https://aboddy.com/blog/what-goes-on-a-company-dashboard.html): A useful company dashboard answers the questions leaders ask every week. Here's what to put on it, how to lay it out, and the numbers most small companies are missing.
+- [How to Turn a Repeat Task Into an AI Skill Your Team Can Run](https://aboddy.com/blog/turn-a-repeat-task-into-an-ai-skill.html): After building 200+ Claude skills and agents for a web team, here's the pattern that works: pick the right task, write it like an SOP, add guardrails, and test it on real work.
 - [Why You Will Fail 10DLC the First Try](https://aboddy.com/blog/why-you-will-fail-10dlc-the-first-try.html): Most A2P 10DLC texting registrations get rejected the first time, usually because of the website. The mistakes reviewers catch and a checklist to pass.
 
 - [Your AI-Built Website Probably Skipped These 15 Things](https://aboddy.com/blog/ai-built-website-checklist.html): AI builders get you a good-looking site in an afternoon. The problems are the things nobody asked it for, so nobody checked.

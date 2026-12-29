@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PGKNCTKC29"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PGKNCTKC29');</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Study: Auto-Banning Vulnerability Scanners Without Blocking Google | Aaron Boddy</title>
+<meta name="description" content="Automated scanners were slowing a shared server that hosts hundreds of sites. Here&#x27;s how they get timed out automatically, while search engines, AI crawlers and SEO tools stay welcome.">
+<link rel="canonical" href="https://aboddy.com/blog/case-study-scanner-auto-ban.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Case Study: Auto-Banning Vulnerability Scanners Without Blocking Google"><meta property="og:description" content="Automated scanners were slowing a shared server that hosts hundreds of sites. Here&#x27;s how they get timed out automatically, while search engines, AI crawlers and SEO tools stay welcome."><meta property="og:url" content="https://aboddy.com/blog/case-study-scanner-auto-ban.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Case Study: Auto-Banning Vulnerability Scanners Without Blocking Google", "description": "Automated scanners were slowing a shared server that hosts hundreds of sites. Here's how they get timed out automatically, while search engines, AI crawlers and SEO tools stay welcome.", "datePublished": "2026-12-29", "author": {"@type": "Person", "name": "Aaron Boddy", "url": "https://aboddy.com/"}, "mainEntityOfPage": "https://aboddy.com/blog/case-study-scanner-auto-ban.html"}</script>
+<link rel="stylesheet" href="blog.css">
+</head>
+<body style="--accent:#efadcd">
+<header class="top">
+  <nav aria-label="Site"><a href="../index.html">← Aaron Boddy</a><a href="../index.html#writing">All articles</a></nav>
+  <div class="in">
+    <span class="tag">Case study</span>
+    <h1>Case Study: Auto-Banning Vulnerability Scanners Without Blocking Google</h1>
+    <p class="dek">Automated scanners were slowing a shared server that hosts hundreds of sites. Here&#x27;s how they get timed out automatically, while search engines, AI crawlers and SEO tools stay welcome.</p>
+    <div class="meta"><span class="av" role="img" aria-label="Aaron Boddy"></span><span>Aaron Boddy · Dec 29, 2026 · 3 min read</span></div>
+  </div>
+</header>
+<main>
+<h2>The Situation</h2>
+<p>A shared hosting server with hundreds of client sites was being hammered by vulnerability scanners probing for old plugin flaws. Load spiked, real visitors waited, and the firewall's own alerts flooded the team channel.</p>
+<p>The hard part wasn't blocking bots. It was blocking the right ones. Googlebot, AI search crawlers and the team's own SEO audit tool all crawl aggressively too, and banning any of them would hurt clients.</p>
+
+<h2>The Rules It Follows</h2>
+<ul>
+<li><b>Only clearly malicious behavior counts:</b> requests for known exploit paths, repeated exploit attempts against CMS extension endpoints, and site cloners pretending to be a browser.</li>
+<li><b>Verified search engine and AI crawlers are never banned.</b> They're checked by reverse DNS, not by the user agent they claim.</li>
+<li><b>The team's audit tools are allowed</b>, even though they request every page.</li>
+<li><b>Bans are temporary.</b> A scanner gets a cool-down, not a permanent block, in case an IP changes hands.</li>
+<li><b>It must not become the load problem.</b> It reads logs on a gentle schedule instead of every couple of minutes.</li>
+</ul>
+
+<h2>What Changed</h2>
+<p>It started in report-only mode, posting digests to the server channel. Once the team had checked the hits, it switched to enforcing. After a later incident it gained two more checks: that every ban is actually live in the firewall, and that repeated exploit attempts are caught even when spread across sites.</p>
+
+<div class="box warn"><b>Watch out for</b><p>User agents lie. Anything that decides "this is Google" from the user agent alone can be fooled by a scraper, and anything that bans by user agent alone will eventually ban Google. Verify, then decide.</p></div>
+
+<div class="cta"><h2>Bots slowing your server down?</h2><p>I'll review your logs and firewall rules and tell you what's safe to block and what you'd regret blocking.</p><a href="../index.html#contact">Get in touch</a></div>
+
+</main>
+<footer>© 2026 Aaron D. Boddy · Spring, TX (Houston)</footer>
+</body>
+</html>
