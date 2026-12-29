@@ -1,13 +1,25 @@
 # Aaron Boddy
 
-> White-label web, AI and search help for agencies and businesses that know they need AI but don't know where to start. Web team lead who keeps about 550 client websites running, builds AI agents and automations (Claude, MCP, n8n, Zapier), and does SEO, GEO and AIO. Based in Spring, TX (Houston). U.S. Air Force veteran.
+> Web team lead who keeps about 550 client websites online and builds the software that runs them: a company dashboard hub, a launch pipeline app, an AI media platform, uptime monitoring and AI agents (Claude, MCP, n8n). Technical SEO, GEO and AIO. Open to full-time and contract roles in web leadership, SEO, AI automation and internal tools or SaaS. Based in Spring, TX (Houston); remote, hybrid or on-site. U.S. Air Force veteran.
 
-## Services
+## Products
 
-- White-label AI: finding where AI fits, Claude and ChatGPT tools, agents, MCP servers, n8n and Zapier automations
-- SEO, GEO and AIO: technical SEO, schema and entity data, AI crawler access, getting cited in AI answers (Bruce Clay SEO training)
-- Joomla and WordPress: builds in YOOtheme, Elementor, Divi, WPBakery, Gutenberg and custom themes; migrations; speed fixes
-- Hosting and security: cPanel/WHM, hacked-site cleanup, server hardening, DNS
+- 1FHub: company dashboard hub with a company home, a view per department and a personal "My Day", on Google sign-in (72 staff, 15 departments)
+- Pipeline: the web app leadership runs the weekly website launch meeting from
+- Media Library: AI-tagged asset platform that replaced a $28,000-a-year tool for about $720 a year
+- SiteWatch: hourly uptime, SSL and DNS monitoring that replaced a $6,000-a-year service for about $60 a year
+- Server Gate: one-hour admin logins so people and AI agents never handle passwords
+
+## Roles
+
+- Web Team Lead or Web Operations Manager
+- Technical SEO, GEO and AIO Lead
+- AI Automation Engineer or Solutions Lead
+- Internal Tools or SaaS Product Builder
+
+## Résumé
+
+- [Résumé](https://aboddy.com/resume.html)
 
 ## Articles
 - [Why You Will Fail 10DLC the First Try](https://aboddy.com/blog/why-you-will-fail-10dlc-the-first-try.html): Most A2P 10DLC texting registrations get rejected the first time, usually because of the website. The mistakes reviewers catch and a checklist to pass.
@@ -25,5 +37,6 @@
 ## Links
 
 - [Home](https://aboddy.com/)
+- [Résumé](https://aboddy.com/resume.html)
 - [GitHub](https://github.com/aboddy-ai)
 - Email: aarondboddy@gmail.com
