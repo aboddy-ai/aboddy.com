@@ -96,10 +96,12 @@ nav ul li:last-child a:hover{background:var(--pink);color:var(--plum)}
 .cwg div{padding:20px 22px;background:var(--bg);border-right:2px solid var(--line);border-bottom:2px solid var(--line)}
 .cwg strong{display:block;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(30px,3.2vw,42px);color:var(--hero);line-height:1.05}
 .cwg span{font-weight:600;font-size:15px}
-.sites{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--plum);border:2px solid var(--plum)}
-.site{display:grid;gap:6px;text-decoration:none;padding:22px;background:color-mix(in srgb,var(--c) 42%,#fffdf8);color:var(--plum)}
+.sites{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--plum);border:2px solid var(--plum)}
+.site{display:grid;gap:6px;align-content:start;text-decoration:none;padding:0 0 20px;background:color-mix(in srgb,var(--c) 42%,#fffdf8);color:var(--plum)}
 .site:hover,.site:focus-visible{background:color-mix(in srgb,var(--c) 70%,#fffdf8)}
-.site b{font-family:Archivo,sans-serif;font-stretch:115%;font-weight:900;font-size:19px;text-transform:uppercase;overflow-wrap:anywhere}
+.site img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-bottom:2px solid var(--plum);margin-bottom:10px}
+.site b,.site span,.site i{padding:0 18px}
+.site b{font-family:Archivo,sans-serif;font-stretch:115%;font-weight:900;font-size:17px;text-transform:uppercase;overflow-wrap:anywhere}
 .site span{font-size:15px;font-weight:500}
 .site i{font:800 12px Archivo,sans-serif;font-style:normal;letter-spacing:.06em;text-transform:uppercase;margin-top:8px}
 .posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:0;border-left:2px solid var(--line)}
@@ -155,6 +157,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .fx>canvas.bg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;display:block}
 @keyframes ping{0%{fill:#fff}100%{}}
 @media(max-width:1000px){.sites,.cwg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1001px) and (max-width:1240px){.sites{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:820px){.top,.head,.path,.cbox{grid-template-columns:minmax(0,1fr)}.fig{min-height:240px}.name{font-size:clamp(46px,12vw,80px)}}
 @media(max-width:560px){.sites,.cwg{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){nav ul a{padding:8px 9px;font-size:12px}.stat{padding:14px 16px}.spec{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.who{grid-template-columns:minmax(0,1fr)}}
@@ -472,15 +475,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="wrap">
     <div class="head">
       <div><p class="lbl"><b>06</b>Sites</p><h2>Selected sites</h2></div>
-      <p>A few live sites I've built, migrated, sped up or cleaned up. Most clients are home technology and AV companies.</p>
+      <p>Live client sites I've built, migrated, sped up or cleaned up, plus two products of my own.</p>
     </div>
     <div class="sites">
-      <a class="site" href="https://www.serviceasap.com" style="--c:#2ee6a6"><b>serviceasap.com</b><span>Post-launch QC, mobile speed fixes and SMS consent compliance</span><i>Visit site ↗</i></a>
-      <a class="site" href="https://ghtgroup.com" style="--c:#ffe14d"><b>ghtgroup.com</b><span>Mobile PageSpeed and caching tune-up on Joomla 6</span><i>Visit site ↗</i></a>
-      <a class="site" href="https://wipliance.com" style="--c:#ff4fa3"><b>wipliance.com</b><span>Custom brand page build and performance fixes</span><i>Visit site ↗</i></a>
-      <a class="site" href="https://mission.tech" style="--c:#4db8ff"><b>mission.tech</b><span>Domain migration with a full 301 redirect map</span><i>Visit site ↗</i></a>
-      <a class="site" href="https://twinpinesav.com" style="--c:#ff6a2b"><b>twinpinesav.com</b><span>Page-builder conversion from YOOtheme to Divi</span><i>Visit site ↗</i></a>
-      <a class="site" href="https://lascala.ca/savant-power/" style="--c:#c8f56a"><b>lascala.ca</b><span>SEO page build and copy for a new product line</span><i>Visit site ↗</i></a>
+      <a class="site" href="https://www.serviceasap.com" style="--c:#2ee6a6"><img src="assets/sites/serviceasap.webp" alt="serviceasap.com share card" width="1200" height="630" loading="lazy" decoding="async"><b>serviceasap.com</b><span>Post-launch QC, mobile speed fixes and SMS consent compliance</span><i>Visit site ↗</i></a>
+      <a class="site" href="https://ghtgroup.com" style="--c:#ffe14d"><img src="assets/sites/ghtgroup.webp" alt="ghtgroup.com share card" width="1200" height="630" loading="lazy" decoding="async"><b>ghtgroup.com</b><span>Mobile PageSpeed and caching tune-up on Joomla 6</span><i>Visit site ↗</i></a>
+      <a class="site" href="https://wipliance.com" style="--c:#ff4fa3"><img src="assets/sites/wipliance.webp" alt="wipliance.com share card" width="1200" height="630" loading="lazy" decoding="async"><b>wipliance.com</b><span>Custom brand page build and performance fixes</span><i>Visit site ↗</i></a>
+      <a class="site" href="https://mission.tech" style="--c:#4db8ff"><img src="assets/sites/mission.webp" alt="mission.tech share card" width="1200" height="630" loading="lazy" decoding="async"><b>mission.tech</b><span>Domain migration with a full 301 redirect map</span><i>Visit site ↗</i></a>
+      <a class="site" href="https://twinpinesav.com" style="--c:#ff6a2b"><img src="assets/sites/twinpines.webp" alt="twinpinesav.com share card" width="1200" height="630" loading="lazy" decoding="async"><b>twinpinesav.com</b><span>Page-builder conversion from YOOtheme to Divi</span><i>Visit site ↗</i></a>
+      <a class="site" href="https://lascala.ca/savant-power/" style="--c:#c8f56a"><img src="assets/sites/lascala.webp" alt="lascala.ca share card" width="1200" height="630" loading="lazy" decoding="async"><b>lascala.ca</b><span>SEO page build and copy for a new product line</span><i>Visit site ↗</i></a>
+      <a class="site" href="https://ggmetric.com" style="--c:#22c55e"><img src="assets/sites/ggmetric.webp" alt="ggmetric.com share card" width="1200" height="630" loading="lazy" decoding="async"><b>ggmetric.com</b><span>My game rating site, written, researched and posted by a crew of AI agents</span><i>Visit site ↗</i></a>
+      <a class="site" href="https://ichmich.com" style="--c:#c6f22e"><img src="assets/sites/ichmich.webp" alt="ichmich.com share card" width="1200" height="630" loading="lazy" decoding="async"><b>ichmich.com</b><span>My community meme app: feed, channels, Meme Dex and trophies, designed, built and run by me</span><i>Visit site ↗</i></a>
     </div>
   </div>
 </section>
@@ -524,17 +529,21 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         <li><h3>U.S. Air Force</h3><p class="when">2006 – 2012</p><p>Aircrew Life Support, Senior Airman. Held a Secret clearance.</p></li>
       </ul>
       <div class="train"><h3>Training</h3>
-      <p>Bruce Clay SEO Training · Cybersecurity, Houston Community College</p></div>
+      <p>Bruce Clay SEO Training · U.S. Air Force technical training, Aircrew Life Support (held a Secret clearance) · Cybersecurity coursework, Houston Community College · Butler Community College · Ongoing self-training in AI agents, Cloudflare and web platforms</p></div>
     </div>
     <div class="side">
       <p class="lbl"><b>09</b>Toolkit</p><h2>The toolkit</h2>
       <div class="kit">
-        <div><b>Product &amp; apps</b><span>Cloudflare Workers, D1 (SQL), KV and R2, JavaScript, Node.js, REST APIs, OAuth and Google sign-in, GitHub with push-to-deploy</span></div>
-        <div><b>AI &amp; automation</b><span>Claude skills and agents, MCP servers, OpenAI API, n8n, Zapier</span></div>
-        <div><b>Web &amp; CMS</b><span>Joomla, WordPress, YOOtheme Pro, Elementor, Divi, WPBakery, Gutenberg, custom themes, PHP, HTML, CSS, JavaScript</span></div>
-        <div><b>Servers</b><span>cPanel/WHM, Apache, MySQL, Bash and cron, DNS, malware cleanup</span></div>
-        <div><b>SEO, GEO &amp; AIO</b><span>Bruce Clay SEO training, technical SEO, schema and entity markup, AI crawler access, answer-first content, AI citation tracking</span></div>
-        <div><b>Analytics &amp; compliance</b><span>GA4, GTM, lead attribution, SMS 10DLC consent, US privacy opt-out banners, Zoho CRM and Forms</span></div>
+        <div><b>Leadership &amp; operations</b><span>Team management, hiring and training, intake and triage, weekly scorecards (L10), SOPs, vendor management</span></div>
+        <div><b>Web &amp; CMS</b><span>Joomla, WordPress, YOOtheme Pro, Elementor, Divi, Beaver Builder, Gutenberg, custom themes, PHP, HTML, CSS</span></div>
+        <div><b>Apps &amp; data</b><span>JavaScript, Node.js, Cloudflare Workers, D1, KV, R2, SQL, MySQL, REST APIs, webhooks, OAuth and Google sign-in, GitHub deploys</span></div>
+        <div><b>AI</b><span>Claude skills, agents and Claude Code, MCP servers, OpenAI API, prompt design, n8n, Zapier, browser automation</span></div>
+        <div><b>Search &amp; analytics</b><span>Technical SEO, GEO and AIO, schema, Search Console, GA4, GTM, PageSpeed and Core Web Vitals, llms.txt</span></div>
+        <div><b>Servers &amp; Linux</b><span>CPanel/WHM, Apache and .htaccess, MySQL, Linux, Bash, cron, SSH, backups and restores</span></div>
+        <div><b>Security</b><span>Malware cleanup, CSF/LFD firewall, RSFirewall, scanner auto-bans, security headers, hardening, CVE patching, access control</span></div>
+        <div><b>DNS, email &amp; SSL</b><span>DNS, registrars, Cloudflare, SPF, DKIM, DMARC, SSL/TLS, domain migrations, redirect maps</span></div>
+        <div><b>Business systems</b><span>Zoho CRM, Forms, Projects and Analytics, Slack, Google Workspace admin, 1Password, Jira, Confluence</span></div>
+        <div><b>Hardware &amp; support</b><span>Tier 3 hosting support, PC and network troubleshooting, home technology and AV systems (Control4, Savant, Crestron, Lutron)</span></div>
       </div>
     </div>
   </div>

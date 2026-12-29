@@ -41,6 +41,9 @@ p{margin:0 0 8px}
 .skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 28px}
 .skills div{font-size:14.5px}
 .skills b{font-weight:700}
+.expert{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px}
+.expert div{font-size:14px;line-height:1.45}
+.expert b{display:block;font-weight:800;font-size:14.5px}
 .job{margin-bottom:16px}
 .job:last-child{margin-bottom:0}
 .job .h{display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;align-items:baseline}
@@ -52,22 +55,33 @@ li{margin:3px 0}
 .prods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px}
 .prods div{font-size:14.5px}
 .prods b{display:block;font-weight:700}
-@media(max-width:700px){header,main{padding-left:20px;padding-right:20px}.strip,.skills,.prods{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(2){border-right:0}.strip div:nth-child(-n+2){border-bottom:2px solid var(--plum)}.skills,.prods{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){header,main{padding-left:20px;padding-right:20px}.strip,.skills,.prods{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(2){border-right:0}.strip div:nth-child(-n+2){border-bottom:2px solid var(--plum)}.skills,.prods,.expert{grid-template-columns:minmax(0,1fr)}}
 @media print{
-  @page{size:letter;margin:.45in}
-  body{background:#fff;font-size:10.5pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  @page{size:letter;margin:.4in}
+  body{background:#fff;font-size:9.6pt;line-height:1.42;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .bar{display:none}
   .page{border:0;margin:0;max-width:none}
-  header{padding:18px 22px 16px}
+  header{padding:14px 20px 12px}
+  header h1{font-size:30pt}
+  header .role{margin:6px 0 8px}
+  .strip div{padding:7px 12px}
+  .strip b{font-size:15pt}
   main{padding:0 22px}
-  section{padding:10px 0;break-inside:avoid}
-  .job{break-inside:avoid}
+  section{padding:7px 0}
+  h2{margin-bottom:7px;break-after:avoid}
+  .expert,.skills,.prods{gap:5px 22px}
+  .expert div,.skills div,.prods div{font-size:9.2pt;line-height:1.38;break-inside:avoid}
+  li{margin:1px 0}
+  .job{margin-bottom:9px}
+  .job .org{margin:1px 0 3px}
+  .job .h{break-after:avoid}
+  li{break-inside:avoid}
   a{text-decoration:none}
 }
 </style>
 </head>
 <body>
-<div class="bar"><a href="/">← Back to aboddy.com</a><button type="button" onclick="print()">Print or save as PDF</button></div>
+<div class="bar"><a href="/">← Back to aboddy.com</a><span style="display:flex;gap:8px;flex-wrap:wrap"><a href="/Aaron-Boddy-Resume.pdf" download>Download PDF</a><button type="button" onclick="print()">Print</button></span></div>
 <div class="page">
   <header>
     <h1>Aaron Boddy</h1>
@@ -85,15 +99,17 @@ li{margin:3px 0}
       <h2>Summary</h2>
       <p>Web team lead with 10 years in web hosting, CMS development and SEO, now focused on building the software and AI agents that let a small team run hundreds of websites. I have saved my company about $185K a year and raised web product profitability 40%. I lead 6 designers and admins, own the servers and security for about 550 client sites, and have designed and shipped 30+ internal apps and 200+ AI skills and agents, from a company-wide dashboard hub to an AI media platform. U.S. Air Force veteran who writes everything down and ships in small weekly releases.</p>
     </section>
-    <section style="--c:var(--mint)">
-      <h2>Core Skills</h2>
-      <div class="skills">
-        <div><b>Leadership:</b> team management, intake and triage, weekly scorecards, SOPs and training</div>
-        <div><b>Web and CMS:</b> Joomla, WordPress, YOOtheme Pro, Elementor, Divi, Gutenberg, custom themes, PHP, HTML, CSS</div>
-        <div><b>Apps and data:</b> JavaScript, Node.js, Cloudflare Workers, D1 (SQL), REST APIs, OAuth and Google sign-in, GitHub deploys</div>
-        <div><b>AI:</b> Claude skills and agents, MCP servers, OpenAI API, prompt design, n8n and Zapier automation</div>
-        <div><b>Search:</b> technical SEO, GEO and AIO, schema and entity data, AI crawler access, GA4 and GTM</div>
-        <div><b>Hosting and security:</b> cPanel/WHM, Apache, MySQL, DNS, malware cleanup, server hardening, Bash and cron</div>
+    <section style="--c:var(--lime)">
+      <h2>Expert In</h2>
+      <div class="expert">
+        <div><b>Web hosting and servers</b>Run a cPanel/WHM shared hosting fleet of about 550 sites: Apache, PHP, MySQL, Linux, backups, updates and uptime.</div>
+        <div><b>Cybersecurity and incident response</b>Malware hunting and cleanup, server hardening, firewall tuning, security headers, CVE patching and live incident containment.</div>
+        <div><b>DNS, domains, email and SSL</b>DNS records and registrars, Cloudflare DNS, SPF, DKIM and DMARC, SSL certificates, domain moves and 301 redirect maps.</div>
+        <div><b>Cloudflare platform</b>Workers, D1, KV, R2, DNS, caching and security rules; I run production apps and monitoring entirely on Cloudflare.</div>
+        <div><b>Joomla and WordPress</b>10 years building, rescuing and speeding up sites in YOOtheme Pro, Elementor, Divi, Beaver Builder and Gutenberg.</div>
+        <div><b>Technical SEO and AI search</b>Site health, schema and entity data, Core Web Vitals, GA4 and GTM, and getting sites cited in Google and AI answers.</div>
+        <div><b>AI agents and automation</b>200+ Claude skills and agents, MCP servers and n8n workflows that do real team work: QC, audits, intake and security.</div>
+        <div><b>Internal tools and SaaS</b>Full-stack JavaScript apps with sign-in, roles, dashboards, APIs and push-to-deploy, built to replace paid software.</div>
       </div>
     </section>
     <section style="--c:var(--sun)">
@@ -134,6 +150,21 @@ li{margin:3px 0}
         </ul>
       </div>
     </section>
+    <section style="--c:var(--mint)">
+      <h2>Core Skills</h2>
+      <div class="skills">
+        <div><b>Leadership and operations:</b> team management, hiring and training, intake and triage, weekly scorecards (L10), SOPs, vendor management</div>
+        <div><b>Web and CMS:</b> Joomla, WordPress, YOOtheme Pro, Elementor, Divi, Beaver Builder, Gutenberg, custom themes, PHP, HTML, CSS</div>
+        <div><b>Apps and data:</b> JavaScript, Node.js, Cloudflare Workers, D1, KV, R2, SQL, MySQL, REST APIs, webhooks, OAuth and Google sign-in, GitHub deploys</div>
+        <div><b>AI:</b> Claude skills, agents and Claude Code, MCP servers, OpenAI API, prompt design, n8n, Zapier, browser automation</div>
+        <div><b>Search and analytics:</b> technical SEO, GEO and AIO, schema, Search Console, GA4, GTM, PageSpeed and Core Web Vitals, llms.txt</div>
+        <div><b>Servers and Linux:</b> cPanel/WHM, Apache and .htaccess, MySQL, Linux, Bash, cron, SSH, backups and restores</div>
+        <div><b>Security:</b> malware cleanup, CSF/LFD firewall, RSFirewall, scanner auto-bans, security headers, hardening, CVE patching, access control</div>
+        <div><b>DNS, email and SSL:</b> DNS, registrars, Cloudflare, SPF, DKIM, DMARC, SSL/TLS, domain migrations, redirect maps</div>
+        <div><b>Business systems:</b> Zoho CRM, Forms, Projects and Analytics, Slack, Google Workspace admin, 1Password, Jira, Confluence</div>
+        <div><b>Hardware and support:</b> Tier 3 hosting support, PC and network troubleshooting, home technology and AV systems (Control4, Savant, Crestron, Lutron)</div>
+      </div>
+    </section>
     <section style="--c:var(--pink)">
       <h2>Selected Products</h2>
       <div class="prods">
@@ -149,7 +180,7 @@ li{margin:3px 0}
     </section>
     <section style="--c:var(--sky)">
       <h2>Training</h2>
-      <p>Bruce Clay SEO Training · Cybersecurity coursework, Houston Community College · Butler Community College</p>
+      <p>Bruce Clay SEO Training · U.S. Air Force technical training, Aircrew Life Support (held a Secret clearance) · Cybersecurity coursework, Houston Community College · Butler Community College · Ongoing self-training in AI agents, Cloudflare and web platforms</p>
     </section>
   </main>
 </div>
