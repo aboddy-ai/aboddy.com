@@ -192,6 +192,34 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .cform .done{display:grid;gap:10px}.cform .done h3{font-size:24px;color:#f2dc84;margin:0}
 @media(max-width:820px){.prod.wide{grid-template-columns:minmax(0,1fr)}.prod.wide .screen{border-right:0;border-bottom:2px solid var(--plum)}}
 @media(max-width:560px){.cform .row{grid-template-columns:minmax(0,1fr)}}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--sun);color:var(--plum);padding:10px 16px;font-weight:800;text-decoration:none}
+.skip:focus{top:12px}
+.menu{display:none;min-height:44px;padding:0 16px;border:2px solid #fff;background:transparent;color:#fff;font:800 13px Archivo,sans-serif;font-stretch:110%;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.menu:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+@media(max-width:760px){
+ .hero nav{flex-wrap:wrap}
+ .menu{display:inline-flex;align-items:center}
+ .hero nav ul{display:none;flex-basis:100%;flex-direction:column;gap:0;border-top:2px solid rgba(255,255,255,.25)}
+ .hero nav ul.open{display:flex}
+ .hero nav ul a{padding:14px 4px;font-size:14px;border-bottom:1px solid rgba(255,255,255,.15)}
+ .hero nav ul li:last-child a{margin-top:12px;text-align:center;padding:14px}
+}
+.mbar{display:none}
+@media(max-width:760px){
+ .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;justify-content:space-between;align-items:center;min-height:52px;padding:0 18px;background:var(--sun);color:var(--plum);border:2px solid var(--plum);font:800 14px Archivo,sans-serif;font-stretch:110%;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25);transform:translateY(140%);transition:transform .25s ease}
+ .mbar span{font:600 14px "Hanken Grotesk",system-ui,sans-serif;text-transform:none;letter-spacing:0}
+ .mbar.show{transform:none}
+ footer{padding-bottom:84px}
+}
+@media(prefers-reduced-motion:reduce){.mbar{transition:none}}
+.clinks{display:flex;flex-wrap:wrap;gap:8px 24px;margin:20px 0 0}
+.clinks a{color:#fff;font-weight:700;text-underline-offset:4px}
+.clinks a:hover{color:var(--sun)}
+.trust{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:16px;color:#dbe6f7}
+.trust li::before{content:"✓";color:var(--sun);font-weight:800;margin-right:10px}
+.win p{font-size:16px}
+#contract .wins{background:transparent;border:0;gap:0 48px}
+#contract .win{background:transparent;padding:18px 0 20px;border-top:2px solid var(--line)}
 .ping{animation:ping 1.2s ease-out}
 .fx{position:relative;isolation:isolate}
 .fx>canvas.bg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;display:block}
@@ -318,11 +346,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 </head>
 <body>
 
+<a class="skip" href="#main">Skip to content</a>
 <header class="hero band fx" data-fx="hero">
   <div class="wrap">
     <nav aria-label="Main">
       <a class="logo" href="#top" id="top"><i>AB</i>Aaron Boddy</a>
-      <ul>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="navlist">Menu</button>
+      <ul id="navlist">
         <li><a href="#results">Results</a></li>
         <li><a href="#roles">Roles</a></li>
         <li><a href="#clients">Client work</a></li>
@@ -338,7 +368,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <div>
         <a class="otw" href="#contact"><i></i>Open to full-time and contract roles</a>
         <div class="who">
-          <img class="me" src="https://github.com/aboddy-ai.png?size=360" alt="Aaron Boddy" width="180" height="180">
+          <img class="me" src="assets/aaron-boddy.webp" alt="Aaron Boddy" width="180" height="180" fetchpriority="high">
           <h1 class="name"><span>Aaron</span><span>Boddy</span></h1>
         </div>
         <p class="pitch">I find and fix what's holding websites back: indexing, speed, broken redirects, hosting, security and tracking. I do it across a fleet of 460+ sites on 3 servers I maintain, and I build the tools and AI agents that make that possible. I work best as the technical lead behind the strategist and account team.</p>
@@ -370,11 +400,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     </div>
   </div>
 </header>
+<main id="main">
 
 <section class="band" id="results">
   <div class="wrap">
     <div class="head">
-      <div><p class="lbl"><b>01</b>Results</p><h2>Problems found and fixed</h2></div>
+      <div><h2>Problems found and fixed</h2></div>
       <p>Technical work measured the honest way: Search Console 90 days before and after, PageSpeed before and after, or a count of what was broken. Client names are left out.</p>
     </div>
     <div class="wins">
@@ -389,12 +420,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   </div>
 </section>
 
-<aside class="ctaband" aria-label="Get in touch"><div class="wrap"><p>Have a site that's slow, broken or not ranking?<span>Send me the URL. I'll tell you what I'd fix first.</span></p><a class="btn" href="#contact" data-topic="fix">Ask for a fix list</a></div></aside>
+<div class="ctaband"><div class="wrap"><p>Have a site that's slow, broken or not ranking?<span>Send me the URL. I'll tell you what I'd fix first.</span></p><a class="btn" href="#contact" data-topic="fix">Ask for a fix list</a></div></div>
 
 <section class="band svc fx" data-fx="night" id="roles">
   <div class="wrap">
     <div class="head">
-      <div><p class="lbl"><b>02</b>Roles</p><h2>Where I'd add the most value</h2></div>
+      <div><h2>Where I'd add the most value</h2></div>
       <p>Full-time or long-term contract. These are the seats I already do the work of, and what a team gets on day one.</p>
     </div>
     <div class="roles">
@@ -409,7 +440,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="band" id="contract">
   <div class="wrap">
     <div class="head">
-      <div><p class="lbl"><b>03</b>Contract</p><h2>Contract and project work</h2></div>
+      <div><h2>Contract and project work</h2></div>
       <p>Open to hourly and project work for agencies and businesses, big or small. Fixed scope, written findings and a fix list you can hand to anyone.</p>
     </div>
     <div class="wins">
@@ -420,16 +451,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <div class="win"><span class="k">Measure</span><h3>GA4, GTM and Search Console Cleanup</h3><p>Tracking you can trust: key events, consent, duplicate tags and ownership sorted out.</p></div>
       <div class="win"><span class="k">Automate</span><h3>AI Agents for Web Teams</h3><p>Claude skills and checks that take repeat QC, audits and intake off your team, with guardrails.</p></div>
     </div>
-    <p class="also" style="margin-top:18px"><a href="#contact" data-topic="contract">Tell me what you need →</a></p>
   </div>
 </section>
 
-<aside class="ctaband" aria-label="Get in touch"><div class="wrap"><p>Need hands on a project?<span>Hourly or fixed scope, with written findings you can hand to anyone.</span></p><a class="btn" href="#contact" data-topic="contract">Start a project</a></div></aside>
+<div class="ctaband"><div class="wrap"><p>Need hands on a project?<span>Hourly or fixed scope, with written findings you can hand to anyone.</span></p><a class="btn" href="#contact" data-topic="contract">Start a project</a></div></div>
 
 <section class="band" id="how">
   <div class="wrap">
     <div class="head">
-      <div><p class="lbl"><b>04</b>How I work</p><h2>What working with me looks like</h2></div>
+      <div><h2>What working with me looks like</h2></div>
       <p>The habits behind the numbers. These are the same rules I hand to my team.</p>
     </div>
     <div class="how">
@@ -445,7 +475,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="band cw" id="clients">
   <div class="wrap">
     <div class="head">
-      <div><p class="lbl"><b>05</b>Client work</p><h2>Client work by the numbers</h2></div>
+      <div><h2>Client work by the numbers</h2></div>
       <p>Work I've delivered or led across hundreds of client sites for home technology and AV companies, counted from my project log.</p>
     </div>
     <div class="cwg">
@@ -468,7 +498,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="band" id="sites">
   <div class="wrap">
     <div class="head">
-      <div><p class="lbl"><b>06</b>Sites</p><h2>Selected sites</h2></div>
+      <div><h2>Selected sites</h2></div>
       <p>Live client sites I've built, migrated, sped up or cleaned up, plus one product of my own.</p>
     </div>
     <div class="sites">
@@ -487,7 +517,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="band" id="products">
   <div class="wrap">
     <div class="head">
-      <div><p class="lbl"><b>07</b>Tools</p><h2>Tools I built to fix recurring problems</h2></div>
+      <div><h2>Tools I built to fix recurring problems</h2></div>
       <p>When the same problem keeps coming back, I build a tool for it. These run every day at the agency I work for, plus two side projects and a rebuild still in development. Screenshots are live, with client details swapped out.</p>
     </div>
     <div class="prods">
@@ -551,12 +581,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   </div>
 </section>
 
-<aside class="ctaband" aria-label="Get in touch"><div class="wrap"><p>Want tools like these for your team?<span>I build the tool when the same problem keeps coming back.</span></p><a class="btn" href="#contact" data-topic="role">Talk about a role</a></div></aside>
+<div class="ctaband"><div class="wrap"><p>Want tools like these for your team?<span>I build the tool when the same problem keeps coming back.</span></p><a class="btn" href="#contact" data-topic="role">Talk about a role</a></div></div>
 
 <section class="band" id="work">
   <div class="wrap">
     <div class="head">
-      <div><p class="lbl"><b>08</b>AI and automation</p><h2>200+ skills, agents and automations</h2></div>
+      <div><h2>200+ skills, agents and automations</h2></div>
       <p>Working tools at an agency with about 500 clients, not demos. Every agent works inside guardrails: no passwords, temporary access, and a person approving anything that can't be undone.</p>
     </div>
     <div class="grid" id="projects"></div>
@@ -566,7 +596,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="band" id="writing">
   <div class="wrap">
     <div class="head">
-      <div><p class="lbl"><b>09</b>Writing</p><h2>Articles and case studies</h2></div>
+      <div><h2>Articles and case studies</h2></div>
       <p>Write-ups of real problems I found and fixed, plus plain-English guides.</p>
     </div>
     <div class="posts">
@@ -586,7 +616,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="band" id="path">
   <div class="wrap path">
     <div>
-      <p class="lbl"><b>10</b>Experience</p><h2>Where I've worked</h2>
+      <h2>Where I've worked</h2>
       <ul class="jobs">
         <li><h3>Web Team Lead, Digital Marketing Agency</h3><p class="when">Houston, TX · Sept 2022 – present</p><p>Lead the web team for a digital marketing agency serving about 500 home technology and AV companies.</p><ul><li>Manage 6 designers and admins and 460+ client sites on 3 servers, across Joomla and WordPress</li><li>Own the hosting servers, security, updates and uptime</li><li>Saved about $185K a year and raised web product profitability 40% by replacing SaaS tools, cutting white-label costs and automating team work</li><li>Designed and shipped 30+ internal apps, including the company dashboard hub, launch pipeline app, media platform and monitoring</li><li>Built 200+ AI skills, agents and automations and the 860+ entry knowledge base the team works from</li></ul></li>
         <li><h3>Web Lead, International Sites</h3><p class="when">June 2019 – Sept 2022</p><p>Ran a company's websites across 13 countries, led a small design and tech team and managed outside vendors.</p></li>
@@ -597,7 +627,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <p>Bruce Clay SEO Training · U.S. Air Force technical training, Aircrew Life Support (held a Secret clearance) · Cybersecurity coursework, Houston Community College · Butler Community College · Ongoing self-training in AI agents, Cloudflare and web platforms</p></div>
     </div>
     <div class="side">
-      <p class="lbl"><b>11</b>Toolkit</p><h2>The toolkit</h2>
+      <h2>The toolkit</h2>
       <div class="kit">
         <div><b>Leadership &amp; operations</b><span>Team management, hiring and training, intake and triage, weekly scorecards (L10), SOPs, vendor management</span></div>
         <div><b>Web &amp; CMS</b><span>Joomla, WordPress, YOOtheme Pro, Elementor, Divi, Beaver Builder, Gutenberg, custom themes, PHP, HTML, CSS</span></div>
@@ -617,8 +647,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="band contact fx" data-fx="hero" id="contact">
   <div class="wrap cbox">
     <div>
-      <p class="lbl"><b>12</b>Contact</p><h2>Hiring for web, SEO or AI? Let's talk.</h2>
-      <p>Send the role or the problem through the form. I'll reply with how I'd approach it and what I'd ship first.</p><div class="btns" style="margin-top:20px"><a class="btn solid" href="resume.html">View my résumé</a><a class="btn ghost" href="#products">See the products</a></div>
+      <p class="lbl">Contact</p><h2>Hiring for web, SEO or AI? Let's talk.</h2>
+      <p>Send the role or the problem through the form. I'll reply with how I'd approach it and what I'd ship first.</p><p class="clinks"><a href="resume.html">View my résumé →</a><a href="Aaron-Boddy-Resume.pdf" download>Download the PDF →</a></p><ul class="trust"><li>Usually replies within one business day</li><li>U.S. Air Force veteran</li><li>460+ sites on 3 servers today</li></ul>
     </div>
     <form class="cform" id="cform" novalidate>
       <div class="fields">
@@ -635,6 +665,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     </form>
   </div>
 </section>
+
+</main>
+<a class="mbar" href="#contact" data-topic="role">Hire me <span>Send a message →</span></a>
 
 <footer><div class="wrap"><span>© 2026 Aaron D. Boddy</span><span>Air Force veteran · Houston, TX</span></div></footer>
 
@@ -721,11 +754,23 @@ f.addEventListener("submit",async e=>{e.preventDefault();f.querySelectorAll("[ar
  if(bad){f[bad].setAttribute("aria-invalid","true");f[bad].focus();return say(bad==="name"?"Add your name.":bad==="email"?"Add an email address I can reply to.":"Tell me a little more (at least 20 characters).","err")}
  btn.disabled=true;btn.textContent="Sending…";say("");
  try{const r=await fetch("/api/contact",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(d)});const j=await r.json().catch(()=>({}));
-  if(r.ok&&j.ok){f.querySelector(".fields").hidden=true;const dn=document.getElementById("cdone");dn.hidden=false;dn.querySelector("h3").focus();return}
+  if(r.ok&&j.ok){try{gtag("event","generate_lead",{form_name:"contact",topic:d.topic})}catch(_){}f.querySelector(".fields").hidden=true;const dn=document.getElementById("cdone");dn.hidden=false;dn.querySelector("h3").focus();return}
   if(j.field&&f[j.field]){f[j.field].setAttribute("aria-invalid","true");f[j.field].focus()}
   say(j.error||"The message didn't send. Try again in a few minutes.","err")
  }catch(err){say("The message didn't send. Check your connection and try again.","err")}
  btn.disabled=false;btn.textContent="Send message"});
+}
+</script>
+<script>
+{
+const b=document.querySelector(".menu"),l=document.getElementById("navlist");
+b.addEventListener("click",()=>{const o=l.classList.toggle("open");b.setAttribute("aria-expanded",o);b.textContent=o?"Close":"Menu"});
+l.addEventListener("click",e=>{if(e.target.closest("a")&&l.classList.contains("open")){l.classList.remove("open");b.setAttribute("aria-expanded","false");b.textContent="Menu"}});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&l.classList.contains("open")){b.click();b.focus()}});
+const bar=document.querySelector(".mbar"),hero=document.querySelector(".hero"),ct=document.getElementById("contact");let inHero=true,inCt=false;
+const up=()=>bar.classList.toggle("show",!inHero&&!inCt);
+new IntersectionObserver(([e])=>{inHero=e.isIntersecting;up()}).observe(hero);
+new IntersectionObserver(([e])=>{inCt=e.isIntersecting;up()},{threshold:.15}).observe(ct);
 }
 </script>
 </body>
