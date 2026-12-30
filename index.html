@@ -2,8 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PGKNCTKC29"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PGKNCTKC29');</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5HGZRV58');</script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aaron Boddy | Technical SEO and Web Operations Lead</title>
@@ -149,6 +148,11 @@ nav ul li:last-child a:hover{background:var(--pink);color:var(--plum)}
 .jobs p{margin:0;color:var(--soft)}
 .train h3{font-size:17px;margin:6px 0 8px}
 .train p{margin:0;color:var(--soft)}
+.certs{display:grid;gap:12px}
+.certs div{display:grid;gap:3px}
+.certs b{font-size:14px}
+.certs span{color:var(--soft);font-size:15px;line-height:1.5}
+.certs i{font-style:normal;font-weight:700;color:var(--ink,inherit)}
 .kit{display:grid;gap:0;border-top:2px solid var(--ink)}
 .kit div{border-bottom:2px solid var(--line);padding:14px 0}
 .kit b{display:block;margin-bottom:4px;font:800 13px Archivo,sans-serif;font-stretch:110%;letter-spacing:.06em;text-transform:uppercase}
@@ -220,6 +224,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .win p{font-size:16px}
 #contract .wins{background:transparent;border:0;gap:0 48px}
 #contract .win{background:transparent;padding:18px 0 20px;border-top:2px solid var(--line)}
+/* Separated grids: every card stands on its own */
+:root{--edge:light-dark(#2b1631,#3d2f48)}
+.wins,.sites,.prods{gap:20px;background:transparent;border:0}
+.win,.site,.prod{border:2px solid var(--edge)}
+.grid,.cwg{gap:20px;border:0}
+.card,.cwg div{border:2px solid var(--edge)}
+.posts{gap:20px;border:0}
+.posts .post{border-left:2px solid var(--edge);border-right:2px solid var(--edge);border-bottom:2px solid var(--edge)}
+.roles{gap:20px}
+#contract .wins{gap:0 48px}
+#contract .win{border:0;border-top:2px solid var(--line)}
+@media(max-width:560px){.wins,.sites,.prods,.grid,.cwg,.posts,.roles{gap:16px}}
 .ping{animation:ping 1.2s ease-out}
 .fx{position:relative;isolation:isolate}
 .fx>canvas.bg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;display:block}
@@ -345,6 +361,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 </style>
 </head>
 <body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5HGZRV58" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <a class="skip" href="#main">Skip to content</a>
 <header class="hero band fx" data-fx="hero">
@@ -623,8 +640,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         <li><h3>Web Advisor, Tier 3, HostGator</h3><p class="when">Houston, TX · 2016 – 2019</p><p>Senior escalation support for cPanel, WHM, email and site errors. Wrote the internal troubleshooting guides.</p></li>
         <li><h3>U.S. Air Force</h3><p class="when">2006 – 2012</p><p>Aircrew Life Support, Senior Airman. Held a Secret clearance.</p></li>
       </ul>
-      <div class="train"><h3>Training</h3>
-      <p>Bruce Clay SEO Training · U.S. Air Force technical training, Aircrew Life Support (held a Secret clearance) · Cybersecurity coursework, Houston Community College · Butler Community College · Ongoing self-training in AI agents, Cloudflare and web platforms</p></div>
+      <div class="train"><h3>Certifications &amp; Training</h3>
+      <div class="certs">
+        <div><b>Search &amp; analytics</b><span>Google Analytics Certification · Google Ads Search Certification · Google Ads Measurement Certification · Semrush SEO Essentials · Semrush Technical SEO and AI Search Essentials · Bruce Clay SEO Training</span></div>
+        <div><b>AI</b><span>Anthropic: Claude Code in Action · Claude 101 · AI Fluency: Framework and Foundations<br><i>In progress:</i> Building with the Claude API · Introduction to Model Context Protocol · MCP Advanced Topics · Introduction to Agent Skills · Introduction to Claude Cowork</span></div>
+        <div><b>Content &amp; AEO</b><span>HubSpot AEO Fundamentals · HubSpot Content Marketing</span></div>
+        <div><b>Security &amp; military</b><span><i>In progress:</i> Fortinet Certified Fundamentals in Cybersecurity<br>U.S. Air Force Aircrew Life Support technical training · SERE Survival School · Air Force Achievement Medal · Held a Secret clearance · Cybersecurity coursework, Houston Community College</span></div>
+      </div></div>
     </div>
     <div class="side">
       <h2>The toolkit</h2>
@@ -754,7 +776,7 @@ f.addEventListener("submit",async e=>{e.preventDefault();f.querySelectorAll("[ar
  if(bad){f[bad].setAttribute("aria-invalid","true");f[bad].focus();return say(bad==="name"?"Add your name.":bad==="email"?"Add an email address I can reply to.":"Tell me a little more (at least 20 characters).","err")}
  btn.disabled=true;btn.textContent="Sending…";say("");
  try{const r=await fetch("/api/contact",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(d)});const j=await r.json().catch(()=>({}));
-  if(r.ok&&j.ok){try{gtag("event","generate_lead",{form_name:"contact",topic:d.topic})}catch(_){}f.querySelector(".fields").hidden=true;const dn=document.getElementById("cdone");dn.hidden=false;dn.querySelector("h3").focus();return}
+  if(r.ok&&j.ok){(window.dataLayer=window.dataLayer||[]).push({event:"generate_lead",topic:d.topic});f.querySelector(".fields").hidden=true;const dn=document.getElementById("cdone");dn.hidden=false;dn.querySelector("h3").focus();return}
   if(j.field&&f[j.field]){f[j.field].setAttribute("aria-invalid","true");f[j.field].focus()}
   say(j.error||"The message didn't send. Try again in a few minutes.","err")
  }catch(err){say("The message didn't send. Check your connection and try again.","err")}
